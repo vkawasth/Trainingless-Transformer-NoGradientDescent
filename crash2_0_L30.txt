@@ -1,0 +1,8 @@
+reached 5.925
+min sep 1.55e-02 pair (np.int64(58), np.int64(88)); min|P| 1.9e-11; smallest |detJ| [1.94020333e-13 1.94020333e-13 2.09157660e-13 2.09157660e-13]
+values of the closest pair [53.88816275-0.00910768j 53.88816275+0.00910768j] real [False False]
++1e-06: straight failing [5, 14, 38, 40, 48, 57], detour failing [5, 14, 40, 48, 57] ['min|P| 1.9e-11 |x| 6.6e+02 cond 6.3e+16', 'min|P| 1.9e-11 |x| 6.6e+02 cond 4.5e+16', 'min|P| 1.9e-11 |x| 6.6e+02 cond 4.6e+16']
++1e-05: straight failing [5, 14, 38, 40, 48, 57], detour failing [5, 14, 38, 40, 48, 57] ['min|P| 1.9e-11 |x| 6.6e+02 cond 6.3e+16', 'min|P| 1.9e-11 |x| 6.6e+02 cond 4.5e+16', 'min|P| 1.9e-11 |x| 6.6e+02 cond 4.6e+16']
++0.0001: straight failing [14, 48], detour failing [5, 14, 40, 48] ['min|P| 1.9e-11 |x| 6.6e+02 cond 6.3e+16', 'min|P| 1.9e-11 |x| 6.6e+02 cond 4.5e+16', 'min|P| 1.9e-11 |x| 6.6e+02 cond 4.5e+16']
++0.001: straight failing [5, 40, 57], detour failing [5, 38, 40, 48, 57] ['min|P| 1.9e-11 |x| 6.6e+02 cond 6.3e+16', 'min|P| 1.9e-11 |x| 6.6e+02 cond 4.6e+16', 'min|P| 1.9e-11 |x| 6.6e+02 cond 4.5e+16']
++0.005: straight failing [14], detour failing [5, 14] ['min|P| 1.9e-11 |x| 6.6e+02 cond 6.3e+16', 'min|P| 1.9e-11 |x| 6.6e+02 cond 4.5e+16']

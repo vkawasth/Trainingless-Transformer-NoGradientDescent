@@ -1,0 +1,6 @@
+failed: tracking failed on the detour 8.937694197136246->8.937723932728368
+last accepted t 8.925 min|P| per strand (5 smallest) [1.52710697e-08 1.52968822e-08 1.52968822e-08 1.53460746e-08
+ 1.53638950e-08] min|detJ| [1.84802422e-09 1.84802422e-09 2.11531757e-09 2.11531757e-09] min sep 0.0790559665554727
+straight +0.001: failing strands [] []
+straight +0.0001: failing strands [] []
+straight +1e-05: failing strands [] []

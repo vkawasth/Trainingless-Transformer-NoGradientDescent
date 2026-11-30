@@ -1,0 +1,21 @@
+start: monodromy 96, tracked ok 96, distinct True (min sep 3.9e-02), rel res 1.2e-08
+Traceback (most recent call last):
+  File "/home/claude/paper/unified/engine/run91.py", line 10, in <module>
+    W = Q.Walker(S, Fw, Gw, L).run(x0, nsub=40); ev = Q.analyse(W)
+  File "/home/claude/paper/unified/engine/lib91.py", line 126, in run
+    t1 = k + q / nsub; x, dt = s.step(x, T[-1], t1); T.append(t1); X.append(x); det.append(dt)
+                               ~~~~~~^^^^^^^^^^^^^^
+  File "/home/claude/paper/unified/engine/lib91.py", line 121, in step
+    tm = t0 + 0.4142 * (t1 - t0); y, d1 = s.step(x, t0, tm, sep, depth + 1); y, d2 = s.step(y, tm, t1, sep, depth + 1); return y, d1 or d2
+                                          ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/paper/unified/engine/lib91.py", line 121, in step
+    tm = t0 + 0.4142 * (t1 - t0); y, d1 = s.step(x, t0, tm, sep, depth + 1); y, d2 = s.step(y, tm, t1, sep, depth + 1); return y, d1 or d2
+                                          ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/paper/unified/engine/lib91.py", line 121, in step
+    tm = t0 + 0.4142 * (t1 - t0); y, d1 = s.step(x, t0, tm, sep, depth + 1); y, d2 = s.step(y, tm, t1, sep, depth + 1); return y, d1 or d2
+                                                                                     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  [Previous line repeated 7 more times]
+  File "/home/claude/paper/unified/engine/lib91.py", line 120, in step
+    if depth >= 10: raise RuntimeError(f"tracking failed on the detour {t0}->{t1}")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: tracking failed on the detour 5.229229563167084->5.2292890409999995

@@ -1,0 +1,43 @@
+start: monodromy 96, tracked ok 96, distinct True (min sep 3.9e-02), rel res 7.7e-12
+/home/claude/paper/unified/engine/lib91.py:31: RuntimeWarning: invalid value encountered in divide
+  Jm[:, i, i] = (R[:, i, None] / P[:, i, :]).sum(-1)                        # d/du_i
+/home/claude/paper/unified/engine/lib91.py:32: RuntimeWarning: invalid value encountered in divide
+  for j in range(s.c - 1): Jm[:, i, s.r + j] = R[:, i] / P[:, i, j]             # d/dv_j
+/home/claude/paper/unified/engine/lib91.py:34: RuntimeWarning: invalid value encountered in divide
+  for i in range(s.r): Jm[:, s.r + j, i] = C[:, j] / P[:, i, j]
+/home/claude/paper/unified/engine/lib91.py:35: RuntimeWarning: invalid value encountered in divide
+  Jm[:, s.r + j, s.r + j] = (C[:, j, None] / P[:, :, j]).sum(-1)
+/home/claude/paper/unified/engine/lib91.py:17: RuntimeWarning: invalid value encountered in divide
+  f = A[:, k + 1:, k] / A[:, k, k][:, None]
+/home/claude/paper/unified/engine/lib91.py:20: RuntimeWarning: invalid value encountered in divide
+  for k in range(n - 1, -1, -1): x[:, k] = (b[:, k] - (A[:, k, k + 1:] * x[:, k + 1:]).sum(1)) / A[:, k, k]
+Traceback (most recent call last):
+  File "/home/claude/paper/unified/engine/run91.py", line 10, in <module>
+    W = Q.Walker(S, Fw, Gw, L).run(x0, nsub=40); ev = Q.analyse(W)
+  File "/home/claude/paper/unified/engine/lib91.py", line 145, in run
+    t1 = k + q / nsub; x, dt = s.step(x, T[-1], t1); T.append(t1); X.append(x); det.append(dt)
+                               ~~~~~~^^^^^^^^^^^^^^
+  File "/home/claude/paper/unified/engine/lib91.py", line 133, in step
+    y, ok = s.S.track(x, s.seg(t0, t1))
+            ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/claude/paper/unified/engine/lib91.py", line 51, in track
+    y = MPStrand(s).track(x[k], path)
+  File "/home/claude/paper/unified/engine/lib91.py", line 283, in track
+    x = x - _mp.lu_solve(s.J(x, a0, b0), s.F(x, a0, b0))
+                         ~~~^^^^^^^^^^^
+  File "/home/claude/paper/unified/engine/lib91.py", line 268, in J
+    Jm[i, i] = sum(R / P[i][j] for j in range(c))
+               ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/paper/unified/engine/lib91.py", line 268, in <genexpr>
+    Jm[i, i] = sum(R / P[i][j] for j in range(c))
+                   ~~^~~~~~~~~
+  File "/usr/local/lib/python3.13/site-packages/mpmath/ctx_mp_python.py", line 523, in __div__
+    v._mpc_ = mpc_div(s._mpc_, t._mpc_, prec, rounding)
+              ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/libmp/libmpc.py", line 203, in mpc_div
+    return mpf_div(t,mag,prec,rnd), mpf_div(u,mag,prec,rnd)
+           ~~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/mpmath/libmp/libmpf.py", line 956, in mpf_div
+    if t == fzero: raise ZeroDivisionError
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError

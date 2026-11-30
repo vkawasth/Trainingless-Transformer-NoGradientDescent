@@ -1,0 +1,6 @@
+failed: tracking failed on the detour 9.825->9.825003715702668
+last accepted t 9.825 min|P| per strand (5 smallest) [5.97438543e-09 5.98140559e-09 5.98193210e-09 5.98193210e-09
+ 6.00402927e-09] min|detJ| [4.08490604e-14 4.08490604e-14 5.45892052e-14 5.45892052e-14] min sep 0.01533803310266535
+straight +0.001: failing strands [54, 88] ['|x|max 7.34e+01 min|P| 5.98e-09 |detJ| 2.02e-06 cond 1.8e+12', '|x|max 7.34e+01 min|P| 5.98e-09 |detJ| 2.02e-06 cond 1.8e+12']
+straight +0.0001: failing strands [95] ['|x|max 7.31e+01 min|P| 6.00e-09 |detJ| 2.06e-04 cond 3.6e+12']
+straight +1e-05: failing strands [43, 95] ['|x|max 7.34e+01 min|P| 5.97e-09 |detJ| 2.65e-06 cond 1.8e+12', '|x|max 7.31e+01 min|P| 6.00e-09 |detJ| 2.06e-04 cond 3.6e+12']
