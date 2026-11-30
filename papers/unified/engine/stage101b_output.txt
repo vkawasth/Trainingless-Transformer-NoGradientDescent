@@ -1,0 +1,6 @@
+thimble 1: 763 full snapshots (2061372 points), marks [560, 611, 664, 713, 763], residuals [-12.0, -11.5, -11.0, -10.5, -9.8], 21 s
+thimble 2: 756 full snapshots (3390729 points), marks [557, 607, 657, 706, 756], residuals [-12.0, -11.5, -11.0, -10.5, -10.0], 30 s
+thimble 3: 736 full snapshots (4585473 points), marks [533, 584, 637, 686, 736], residuals [-11.9, -11.4, -10.8, -10.4, -9.8], 47 s
+thimble 4: 743 full snapshots (4457370 points), marks [540, 591, 644, 693, 743], residuals [-11.8, -11.3, -10.9, -10.3, -9.8], 48 s
+thimble 5: 731 full snapshots (4029049 points), marks [528, 579, 632, 681, 731], residuals [-11.9, -11.4, -10.9, -10.4, -9.8], 37 s
+thimble 6: 739 full snapshots (5578560 points), marks [536, 587, 640, 689, 739], residuals [-11.9, -11.4, -10.8, -10.4, -9.8], 53 s

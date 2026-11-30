@@ -1,0 +1,4 @@
+PASS U1: (calibration) every transported loop lies on its fibre (residual < 1e-6) with Arg winding (0,0), at every rung
+PASS U2: convergence: first rung with all degrees constant on the deep faces and unchanged at the next rung: R* = 1500; constant at rungs [1500.0, 4800.0, 15000.0, 48000.0]
+PASS U3: |degree| (lower, upper) at R* [(0, 1), (0, 1), (0, 1), (0, 0), (0, 0), (1, 0)] vs prediction [(0, 1), (0, 1), (0, 1), (0, 0), (0, 0), (1, 0)]
+PASS U4: after the CI3 orientation flips, all nonzero degrees at R* have one common sign: [(0, 1), (0, 1), (0, 1), (0, 0), (0, 0), (1, 0)]

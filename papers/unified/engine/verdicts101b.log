@@ -1,0 +1,3 @@
+FAIL Y0: (calibration) on each deep face the thimble covers, the Jacobian sign of Arg (with the CI3 flips) equals the sign of the Study 100 degree; faces it does not cover have degree 0
+FAIL Y1: no folds: on each deep face, the Jacobian of Arg has one sign at every thimble point mapping into it, for all six thimbles (to R = 48000)
+FAIL Y2: hence rank HW = |degree| on the deep faces (rank lemma), and the ranks [(0, 1), (0, 1), (0, 1), (0, 0), (0, 0), (1, 0)] equal the stalk dimensions of kappa(F_i) [[0, 1], [0, 1], [0, 1], [0, 0], [0, 0], [1, 0]]

@@ -1,0 +1,3 @@
+PASS RK1: signed / unsigned counts on z^2 + c and a fold: [([2, 2, 2, 0], [2, 2, 2, 0]), ([0, 0, 0, 0], [2, 0, 0, 2])] (expected (2,2,2,0)/(2,2,2,0) and (0,0,0,0)/(2,0,0,2))
+PASS RK2: stalk dimensions of kappa(F_i) on the big faces (each a single degree), swapped labeling (lower, upper): [(0, 1), (0, 1), (0, 1), (0, 0), (0, 0), (1, 0)]
+PASS RK3: (a trivial algebraic fact, recorded for completeness) for 50 random complexes concentrated in one parity, every odd-degree differential is zero, so rank of cohomology = number of generators

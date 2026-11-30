@@ -1,0 +1,6 @@
+thimble 1: 762 snapshots, marks at the rungs [559, 610, 663, 712, 762], fibre residuals [-12.0, -11.5, -11.0, -10.5, -9.8] (log10), 19 s
+thimble 2: 755 snapshots, marks at the rungs [556, 606, 656, 705, 755], fibre residuals [-12.0, -11.5, -11.0, -10.5, -10.0] (log10), 26 s
+thimble 3: 735 snapshots, marks at the rungs [532, 583, 636, 685, 735], fibre residuals [-11.9, -11.4, -10.8, -10.4, -9.8] (log10), 39 s
+thimble 4: 742 snapshots, marks at the rungs [539, 590, 643, 692, 742], fibre residuals [-11.8, -11.3, -10.9, -10.3, -9.8] (log10), 37 s
+thimble 5: 730 snapshots, marks at the rungs [527, 578, 631, 680, 730], fibre residuals [-11.9, -11.4, -10.9, -10.4, -9.8] (log10), 32 s
+thimble 6: 738 snapshots, marks at the rungs [535, 586, 639, 688, 738], fibre residuals [-11.9, -11.4, -10.8, -10.4, -9.8] (log10), 46 s

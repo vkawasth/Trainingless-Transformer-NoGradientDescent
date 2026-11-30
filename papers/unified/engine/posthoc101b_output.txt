@@ -1,0 +1,2 @@
+thimble 1: deep grid cells under the thimble 1069, of which under a fold (both signs) 20; snapshots containing both signs 16 of 763, by segment (0 = critical point to R = 480, then rungs) [16, 0, 0, 0, 0]
+thimble 2: deep grid cells under the thimble 1304, of which under a fold (both signs) 244; snapshots containing both signs 577 of 756, by segment (0 = critical point to R = 480, then rungs) [557, 20, 0, 0, 0]

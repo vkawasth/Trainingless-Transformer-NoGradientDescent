@@ -1,0 +1,1 @@
+dev run 1: KM1, KM2 PASS, then crash in KM3 (numpy integer to a negative power: (-1)**(sh_i - sh_j)); fixed with abs()

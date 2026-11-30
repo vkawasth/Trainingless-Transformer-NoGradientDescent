@@ -1,0 +1,9 @@
+thimble 1: Jacobian signs over the deep faces {'lower': {'1': 0, '-1': 0}, 'upper': {'1': 950, '-1': 10766}}; near-zero excluded 0 of 11716; Study 100 degree (lower, upper) (0, 1)
+thimble 2: Jacobian signs over the deep faces {'lower': {'1': 46034, '-1': 57845}, 'upper': {'1': 112694, '-1': 6732}}; near-zero excluded 27 of 223332; Study 100 degree (lower, upper) (0, 1)
+thimble 3: Jacobian signs over the deep faces {'lower': {'1': 0, '-1': 0}, 'upper': {'1': 70515, '-1': 0}}; near-zero excluded 0 of 70515; Study 100 degree (lower, upper) (0, 1)
+thimble 4: Jacobian signs over the deep faces {'lower': {'1': 0, '-1': 0}, 'upper': {'1': 0, '-1': 0}}; near-zero excluded 0 of 0; Study 100 degree (lower, upper) (0, 0)
+thimble 5: Jacobian signs over the deep faces {'lower': {'1': 0, '-1': 0}, 'upper': {'1': 0, '-1': 0}}; near-zero excluded 0 of 0; Study 100 degree (lower, upper) (0, 0)
+thimble 6: Jacobian signs over the deep faces {'lower': {'1': 51015, '-1': 0}, 'upper': {'1': 0, '-1': 0}}; near-zero excluded 0 of 51015; Study 100 degree (lower, upper) (1, 0)
+FAIL Y0: (calibration) on each deep face the thimble covers, the Jacobian sign of Arg (with the CI3 flips) equals the sign of the Study 100 degree; faces it does not cover have degree 0
+FAIL Y1: no folds: on each deep face, the Jacobian of Arg has one sign at every thimble point mapping into it, for all six thimbles (to R = 48000)
+FAIL Y2: hence rank HW = |degree| on the deep faces (rank lemma), and the ranks [(0, 1), (0, 1), (0, 1), (0, 0), (0, 0), (1, 0)] equal the stalk dimensions of kappa(F_i) [[0, 1], [0, 1], [0, 1], [0, 0], [0, 0], [1, 0]]

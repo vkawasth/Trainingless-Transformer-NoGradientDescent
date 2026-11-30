@@ -1,0 +1,10 @@
+thimble 1: loop at 480 vs Study 75 Hausdorff 0.0e+00 rad; |signed| = |Study 100 degree| on 0.5106 of deep points; at R = 48000 deep points with unsigned != |signed| (folds): 0; max unsigned 0; median unsigned (lower, upper) (0, 0)
+thimble 2: loop at 480 vs Study 75 Hausdorff 1.8e-06 rad; |signed| = |Study 100 degree| on 0.6487 of deep points; at R = 48000 deep points with unsigned != |signed| (folds): 203; max unsigned 3; median unsigned (lower, upper) (0, 0)
+thimble 3: loop at 480 vs Study 75 Hausdorff 0.0e+00 rad; |signed| = |Study 100 degree| on 0.9932 of deep points; at R = 48000 deep points with unsigned != |signed| (folds): 0; max unsigned 1; median unsigned (lower, upper) (0, 1)
+thimble 4: loop at 480 vs Study 75 Hausdorff 0.0e+00 rad; |signed| = |Study 100 degree| on 1.0000 of deep points; at R = 48000 deep points with unsigned != |signed| (folds): 0; max unsigned 0; median unsigned (lower, upper) (0, 0)
+thimble 5: loop at 480 vs Study 75 Hausdorff 8.5e-05 rad; |signed| = |Study 100 degree| on 1.0000 of deep points; at R = 48000 deep points with unsigned != |signed| (folds): 0; max unsigned 0; median unsigned (lower, upper) (0, 0)
+thimble 6: loop at 480 vs Study 75 Hausdorff 7.2e-14 rad; |signed| = |Study 100 degree| on 0.9950 of deep points; at R = 48000 deep points with unsigned != |signed| (folds): 0; max unsigned 1; median unsigned (lower, upper) (1, 0)
+FAIL X0: (calibration) re-transported loops reproduce Study 75 (max Hausdorff 8.5e-05 rad) and mesh degrees reproduce Study 100's on >= 99.5% of deep points (min 0.5106)
+FAIL X1: on every deep-face grid point, every thimble (to R = 48000) has unsigned count = |signed count| <= 1: all intersection points of one sign, so rank HW = |degree| (rank lemma)
+FAIL X2: ranks (lower, upper) [(0, 0), (0, 0), (0, 1), (0, 0), (0, 0), (1, 0)] equal the stalk dimensions of kappa(F_i) [[0, 1], [0, 1], [0, 1], [0, 0], [0, 0], [1, 0]]
+X3 (registered diagnostic): share of thin-face grid points whose degree is unchanged from R = 15000 to 48000, per thimble: 0.990, 0.985, 0.997, 0.998, 0.999, 0.997; thin faces carry the thimble ends, so end avoidance (lem:degwrap) is not expected there

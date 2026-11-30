@@ -1,0 +1,5 @@
+thimble 1: loop at 480 vs Study 75 Hausdorff 0.0e+00 rad; |signed| = |Study 100 degree| on 0.5106 of deep points; at R = 48000 deep points with unsigned != |signed| (folds): 0; max unsigned 0; median unsigned (lower, upper) (0, 0)
+thimble 2: loop at 480 vs Study 75 Hausdorff 1.8e-06 rad; |signed| = |Study 100 degree| on 0.6487 of deep points; at R = 48000 deep points with unsigned != |signed| (folds): 203; max unsigned 3; median unsigned (lower, upper) (0, 0)
+thimble 3: loop at 480 vs Study 75 Hausdorff 0.0e+00 rad; |signed| = |Study 100 degree| on 0.9932 of deep points; at R = 48000 deep points with unsigned != |signed| (folds): 0; max unsigned 1; median unsigned (lower, upper) (0, 1)
+thimble 4: loop at 480 vs Study 75 Hausdorff 0.0e+00 rad; |signed| = |Study 100 degree| on 1.0000 of deep points; at R = 48000 deep points with unsigned != |signed| (folds): 0; max unsigned 0; median unsigned (lower, upper) (0, 0)
+run 1 of the registered evaluation was stopped by the 50-min background limit after 4 of 6 thimbles; the unchanged script is rerun to completion

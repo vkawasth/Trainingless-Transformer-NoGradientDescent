@@ -1,0 +1,4 @@
+PASS LD1: differences of adjacent dP6 rays are the six rays, so the compact-edge lines are the kagome circles at pi; they cross both deep faces
+PASS LD2: prediction (lower, upper) under the swapped labeling with corrected chi: [(0, 1), (0, 1), (0, 1), (0, 0), (0, 0), (1, 0)]
+PASS LD3: CI3 orientation flips at R = 480 (True = reverse the stored loop): [True, False, False, True, False, False]
+PASS LD4: P2 pilot: deep-face degree sets at R = 480, 1500, 4800 per thimble [[((1,), (0,)), ((1,), (0,)), ((1,), (0,))], [((0,), (0,)), ((0,), (0,)), ((0,), (0,))], [((0,), (1,)), ((0,), (1,)), ((0,), (1,))]]; residuals < 1e-6, windings (0,0)
