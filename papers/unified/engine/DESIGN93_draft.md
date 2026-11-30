@@ -1,4 +1,8 @@
-# Study 93 DESIGN — DRAFT, NOT REGISTERED (v2, 2026-11-24; v1 same day)
+# STATUS 2026-11-25: NOT REGISTERED -- converted after a theorem audit (paper sec:mcg part 5, "An instructional failure").
+# Experiment E vacuous (live set = {positive thimble} for real data); A2 nearly forced by construction; A3 vacuous on 2x3; A4 classical;
+# B theorems (prop:subtorus, credal pushforward); C record only; D decided by thm:ncycle facets and prop:anchor (CF = TV with an anchor).
+# Calibration kept as illustration (calib/). Experiment A calibration was stopped unfinished (no open question left).
+# Study 93 DESIGN — DRAFT, NOT REGISTERED (v5, 2026-11-25: B and C reformulated after calibration; v4, 2026-11-25: Experiment E added; v3 Experiment D; v2, v1 2026-11-24)
 # Structural transfer: what an earlier contingency model passes on to a different region (same table size) or to a finer table
 # (larger size), decided by three typed operators Restrict / Extend / Prune before any expensive geometry.
 # Registered separately from Study 92 so the hypotheses do not mix. Tentative prefix XT (grep 2026-11-24: unused).
@@ -47,26 +51,20 @@ between regions with similar climatology; the effect cannot, and is tested class
   XT-A3 O2: off-tie collisions of region 1 do not recur in region 2 at matching margins beyond a registered fraction; ties do.
   XT-A4 O5 detects the odds-ratio difference at the registered sample size; the Frechet band (margins only) is RECOMPUTE, the rule HONOR.
 
-## Experiment B (same region, finer table; 2x3 inside 3x4)
- CORRECTION to v1: sending the new row's MARGIN to 0 does not degenerate W in our parametrisation (a_3j = exp(-L f_3 g_j) -> 1, not 0),
- so v1's "6 converge, 90 escape" was unfounded. The correct one-input degeneration sends the new row's COEFFICIENTS to 0 along a registered
- schedule a_3j = delta^{w_j} c_j, delta -> 0 (a regular subdivision of the 3x4 exponent polytope induced by the heights).
-  XT-B1 (exact, no tracking) the cluster counts are the normalised volumes of the cells of the induced subdivision (Viro / BKK), computed
-        by exact LP; tracked only as a check on a few delta values.
-  XT-B2 inherited walls: 2x3 ties and caustics continue as walls of the 3x4 family for small delta (located within a registered tolerance).
-  XT-B3 O6 at old/new wall intersections: commuting vs braid; RECORD the fraction of old structure that passes unchanged.
-  XT-B4 Restrict (b) vs (a): merging categories of the 3x4 table back to 2x3 gives the same Frechet band as the face route only when the
-        registered collapsibility condition holds (exact LP).
+## Experiment B (a subtable inside a larger table) — REFORMULATED in v5 after calibration (calib/cayley_cal.py, subdiv_cal.py)
+ Calibration findings (recorded): the 2x3 subtable is NOT a face of the 3x4 mirror (its six exponents are affinely independent in the 3x4
+ lattice, rank 5, vs rank 2 in the 2x3 mirror); the induced subdivision (heights 0 old / 1 new) has 35 cells of volumes 1, 2, 5, 16 and no
+ old cell. v1-v4's cluster prediction is withdrawn. The correct relation is prop:subtorus (paper): W_big o iota = W_small + sum of new
+ coefficients on an embedded subtorus.
+  XT-B1 (exact) the identity of prop:subtorus at held-out coefficients and points, for the registered subtable shapes (tolerance 1e-12).
+  XT-B2 (exact, statistical level) the transportation polytope of the subtable is the face {new cells = 0} of the full one; the Frechet
+        band of a subtable quantity from the full table's margins contains the band from the subtable's own margins (LP, 1e-9).
+  XT-B3 (exact) aggregation pushes the credal set onto the merged credal set (proportional splitting; LP on held-out margins).
 
-## Experiment C (the first multi-input operation: stacking two regions) — NEW in v2
- E(X1, X2) = the 4x3 table with rows (region 1 seeded, region 1 unseeded, region 2 seeded, region 2 unseeded); column margins add
- (the a.x + b of the proposal). Its exponent configuration is (to be checked) the Cayley configuration of the two 2x3 blocks.
-  XT-C1 (exact) Cayley trick: degenerating the cross-block coefficients clusters the critical points into the two blocks' (6 each, when each
-        block is Newton-nondegenerate) plus mixed cells whose total is a mixed volume (Bernstein: an intersection number of toric
-        divisors); compare with the normalised volume of the 4x3 polytope. This is Theorem C of the proposal at the count level.
-  XT-C2 (2x3 blocks only, curve level) the blocks' collision and caustic pairs keep their intersection data (prop:disjoint, A2 model);
-        Stokes-related pairs across blocks are computed.
-  XT-C3 RECORD: Frechet bands of the stacked table vs the two regional bands (statistical intersection, exact LP).
+## Experiment C (stacking two regions) — REDUCED in v5 to the statistical level
+ Calibration finding (recorded): the stacked 4x3 table is not a Cayley configuration of its blocks (no affine function separates the
+ regions: the mirror lattice quotients row indicators). Mixed-volume prediction withdrawn.
+  XT-C1 RECORD Frechet bands of the stacked table vs the regional bands, and the decision each supports.
 
 ## Experiment D (a ring of sources: lift decoding) — NEW in v3, 2026-11-24/25
  A single contingency table (and a stacked table) is one context: never contextual, CF = 0 (paper: "Lift decoding, and where it applies").
@@ -76,6 +74,18 @@ between regions with similar climatology; the effect cannot, and is tested class
         (prop:liftgraph, cycle rank 2).
   XT-D2 RECORD how CF changes under Extend (a source joins), Restrict (a source leaves) and when a masked source is introduced;
         whether a decision band computed from the glued part (mass 1 - CF) still identifies the decision.
+
+## Experiment E (the thimble reading as a predictor) — NEW in v4, 2026-11-25 (moved from Study 92)
+ Question: does a switch of the dominant class of thimbles warn of a decision reversal earlier than the Frechet band does?
+ Setting: synthetic 2x3 histories (weekly margins), an honest source and a masked source (a registered masking rule); decision
+ quantity q = P(above | seeded) vs theta; the decision maker's action at week k = the point estimate's side of theta.
+ Classes: real critical points of W at week k, each giving a cell table p (u_i + v_j); class = side of theta of its q; dominant class =
+ class of the real critical point with least Re v (largest support e^{-v/hbar}).
+ Warnings for a reversal at week k*: (a) band warning = first week before k* at which the Frechet band for q contains theta;
+ (b) thimble warning = first week before k* at which the dominant class differs from the current action.
+  XT-E1 (registered prediction, direction fixed at registration after calibration) compare lead times over held-out reversals.
+  XT-E2 RECORD false-alarm rates of both warnings (warnings not followed by a reversal within K weeks).
+ Pre-registered studies in Part III found braid summaries added nothing; this test may fail and the failure is kept.
 
 ## Operad (stated carefully)
  Not claimed. Single-input extensions (face inclusions) compose trivially (a face of a face is a face), so a chain 2x3 -> 3x4 -> 4x5 is a

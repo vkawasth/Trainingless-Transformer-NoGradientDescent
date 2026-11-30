@@ -1,0 +1,9 @@
+POST HOC (2026-11-26, after the registered verdicts; no verdict depends on this file)
+P3 design: max audit cost 3 <= budget 4, so V(s,4) > 0 whenever a feasible lie-set exists: P3 could not pass (audit gap).
+P1 mechanism: target facets had redundancy 1 in 115/130 pairs; one added recorder leaves them coverable by a 2-coalition (usually no effect);
+  it raised V in only 5 of those 115; with redundancy 2 -> 3 (> s) it raised V in 14/15. A recorder mainly helps when it lifts
+  redundancy above the coalition size (not iff: coverage of one facet by a coalition need not extend to the other facets).
+No feasible lie at B=4 (cross-source gluing blocks fabrication): s=1 0.966, s=2 0.876, s=3 0.742
+CORRECTION (2026-11-26, found while running Study 94): the line above giving 0.966 / 0.876 / 0.742 reports the fraction of instances
+with V(s,4) = 1, i.e. detection certain at budget 4, NOT the fraction with no feasible lie. Counted directly, no feasible lie exists
+in 0.732 / 0.516 / 0.204 of instances for s = 1 / 2 / 3 (seed 9301). The original line is kept above; this note supersedes it.

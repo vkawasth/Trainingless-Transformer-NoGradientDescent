@@ -1,0 +1,7 @@
+instances 500; gate failures 0 (0.0%)
+P1: population 130; recorder beats budget in 4 (3.1%; threshold 60%) -> FAIL
+P2: population 614; share above baseline in 432 (70.4%; threshold 70%) -> PASS
+P3: Z(1) = 0.000, Z(2) = 0.000, difference 0.000 (threshold 0.15) -> FAIL
+S93P1 FAIL
+S93P2 PASS
+S93P3 FAIL

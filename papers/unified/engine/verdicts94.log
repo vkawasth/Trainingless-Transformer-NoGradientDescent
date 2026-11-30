@@ -1,0 +1,8 @@
+instances 1000; gate failures 0 (0.0%)
+pairs with 0 < V(2,B) < 1 and a target: 285; forced wins excluded (F3): 7; population 278
+Q1: lift beats one budget unit in 63/278 (22.7%; threshold 60%) -> FAIL
+Q2: lift raises V by >= 0.25 in 165/278 (59.4%; threshold 50%) -> PASS
+Q3: Z(1) = 0.1850, Z(2) = 0.3540, difference 0.1690 (threshold 0.03) -> PASS
+S94Q1 FAIL
+S94Q2 PASS
+S94Q3 PASS

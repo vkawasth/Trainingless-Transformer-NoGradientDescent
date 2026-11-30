@@ -1,0 +1,6 @@
+POST HOC (2026-11-26, after the registered verdicts; no verdict depends on this file)
+B=1: n=29; lift beats budget 1; tie 25; mean gain lift 0.460, budget 0.466
+B=2: n=68; lift beats budget 19; tie 41; mean gain lift 0.369, budget 0.279
+B=3: n=181; lift beats budget 43; tie 98; mean gain lift 0.259, budget 0.190
+No feasible lie at all (direct count): Study 94 s=1,2,3: 0.747, 0.502, 0.205; Study 93: 0.732, 0.516, 0.204.
+Overall (B pooled): lift strictly better 63/278, tie 164/278, strictly worse 51/278. Q1 asked for strictly better; ties are common because both interventions often raise V to 1.
