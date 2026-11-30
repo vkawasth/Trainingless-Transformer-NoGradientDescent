@@ -1,0 +1,1 @@
+2026-11-27 dev run 2: MT1 FAIL (test bug: forced non-transversal S2 had more vectors than s), MT2 PASS, then crash in MT3 (sample size); no output file written

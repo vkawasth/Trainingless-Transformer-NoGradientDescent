@@ -1,0 +1,10 @@
+PASS NU1: independence is natural for all stochastic pre- and post-processing; naturality under the single map X -> point forces independence; leximin is not natural
+PASS NU2: identities plus reset arrows form a category, and 1 -> I, R_pq -> independence is a strict functor
+NU4: closed form agrees with enumeration on a 23x23 grid: True; nonempty sign regions: 24; numerator factors seen: ['2*a + b - 1', '2*a + b - 2', '2*a - 1', '2*a - b', '2*a - b - 1', '2*b**2 - 2*b + c', '2*b**2 - 2*b - c + 1', '2*c - 1', 'a', 'a + 2*b**2 - 2*b', 'a - 1', 'a - 2*b**2 + 2*b - 1', 'b + 2*c - 1', 'b + 2*c - 2', 'b - 2*c', 'b - 2*c + 1', 'c', 'c - 1']
+NU4: factors other than (2a-1), (2c-1) vanishing inside a region: [((1, 1, 1, -1, 1, 1), '2*b**2 - 2*b + c', 'nonlinear'), ((1, 1, 1, -1, 1, -1), 'a - 2*b**2 + 2*b - 1', 'nonlinear'), ((1, 1, -1, 1, 1, 1), '2*b**2 - 2*b - c + 1', 'nonlinear'), ((1, 1, -1, 1, -1, 1), 'a - 2*b**2 + 2*b - 1', 'nonlinear'), ((-1, -1, 1, -1, 1, -1), 'a + 2*b**2 - 2*b', 'nonlinear'), ((-1, -1, 1, -1, -1, -1), '2*b**2 - 2*b + c', 'nonlinear'), ((-1, -1, -1, 1, -1, 1), 'a + 2*b**2 - 2*b', 'nonlinear'), ((-1, -1, -1, 1, -1, -1), '2*b**2 - 2*b - c + 1', 'nonlinear')]
+NU4: exact check including region boundaries (denominators 6, 10, 12, 30): exceptions 0
+FAIL NU4: for strictly positive binary laws, leximin composes iff p or r is uniform (closed form, region-wise factorisation, boundary enumeration)
+PASS NU3: for non-uniform binary p the intersection of V_pqr(lex) over q, r is {p} (quotient collapses to the codiscrete category); for uniform p it is the whole simplex
+NU5 (computed, float LP; not a check) (2, 3, 2): {'triples': 150, 'compose': np.int64(89), 'uniform_endpoint': 89, 'compose_given_uniform': np.int64(89), 'compose_without_uniform': np.int64(0), 'lex_pr_is_independence_when_composing': 89}
+NU5 (computed, float LP; not a check) (3, 3, 3): {'triples': 120, 'compose': np.int64(71), 'uniform_endpoint': 71, 'compose_given_uniform': np.int64(71), 'compose_without_uniform': np.int64(0), 'lex_pr_is_independence_when_composing': 71}
+RESULT FAIL

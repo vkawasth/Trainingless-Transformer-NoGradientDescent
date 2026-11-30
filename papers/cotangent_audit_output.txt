@@ -1,0 +1,7 @@
+HR1: 60 random chains (2-4 point spaces, 30% with an independence factor): kernels multiply, identities go to I, and the cotangent lifts compose transversally to the lift of the composite: True
+PASS HR1: the cotangent realization is a functor on the full-support part of Cpl
+HR2: 202 leximin chains 2 -> 2 -> 2 (exact): p lies in V always; dim V distribution {0: 178, 1: 24} (0: V = {p}; 1: history and reselection agree)
+PASS HR2: V contains p, dim V = (n-1) - rank(L_hist - L_end), and the conormals meet cleanly in dimension (n-1-rho)+(m-1-rho)
+HR3 (computed, float LP; not a verdict): 60 leximin chains 3 -> 3 -> 3: dim V distribution {1: 23, 0: 37} (simplex dimension 2)
+PASS HR4: a stochastic matrix with integer entries is deterministic (one 1 per row); integral-affine descent admits only deterministic kernels
+RESULT PASS

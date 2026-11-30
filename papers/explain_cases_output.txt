@@ -1,0 +1,31 @@
+XC1 procurement: 64 states; 30 give 'B wins'
+   H1 genuine failure: compatible True; sufficient as stated False; sufficient with 'B compliant' True; load-bearing ['tA', 'tB']; idle ['crit', 'apply', 'pref']
+   H2 inconsistent application: compatible True; sufficient as stated False; sufficient with 'B compliant' True; load-bearing ['apply', 'tB']; idle ['tA', 'crit', 'pref']
+   H3 criteria changed: compatible True; sufficient as stated False; sufficient with 'B compliant' True; load-bearing ['crit', 'tB']; idle ['tA', 'apply', 'pref']
+   H4 preference: compatible True; sufficient as stated False; sufficient with 'B compliant' True; load-bearing ['pref', 'tB']; idle ['tA', 'crit', 'apply']
+   H1 vs H2: {"A's score sheet": 'never', 'criteria log': 'never', 'independent re-test of A': 'always', "B's score sheet": 'never', 'evaluator communications': 'never', "other bidders' sheets (B, C)": 'never'}
+   H1 vs H3: {"A's score sheet": 'never', 'criteria log': 'always', 'independent re-test of A': 'always', "B's score sheet": 'never', 'evaluator communications': 'never', "other bidders' sheets (B, C)": 'never'}
+   H1 vs H4: {"A's score sheet": 'always', 'criteria log': 'never', 'independent re-test of A': 'always', "B's score sheet": 'never', 'evaluator communications': 'always', "other bidders' sheets (B, C)": 'never'}
+   H2 vs H3: {"A's score sheet": 'never', 'criteria log': 'always', 'independent re-test of A': 'never', "B's score sheet": 'never', 'evaluator communications': 'never', "other bidders' sheets (B, C)": 'never'}
+   H2 vs H4: {"A's score sheet": 'always', 'criteria log': 'never', 'independent re-test of A': 'never', "B's score sheet": 'never', 'evaluator communications': 'always', "other bidders' sheets (B, C)": 'never'}
+   H3 vs H4: {"A's score sheet": 'always', 'criteria log': 'always', 'independent re-test of A': 'never', "B's score sheet": 'never', 'evaluator communications': 'always', "other bidders' sheets (B, C)": 'never'}
+PASS XC1: in the procurement case every account is possible; A's score sheet separates only the preference account; a re-test of A separates genuine failure from the rest; the criteria log separates changed criteria; inconsistent application is separated only by a re-test together with the criteria log
+XC2 cybersecurity: 36 consistent states; 24 give 'revoked'
+   H1 knowing violation: possible True; instruction states compatible with the revocation: ['none']
+   H2 authorised instruction: possible True; instruction states compatible with the revocation: ['produced after']
+   H3 compromised account: possible True; instruction states compatible with the revocation: ['none', 'produced after']
+   H4 administrator error: possible True; instruction states compatible with the revocation: ['none', 'produced after']
+   H1 vs H2: {'device log': 'never', 'MFA log': 'never', 'instruction record with timestamp': 'always', 'admin change log': 'never'}
+   H1 vs H3: {'device log': 'sometimes', 'MFA log': 'sometimes', 'instruction record with timestamp': 'sometimes', 'admin change log': 'sometimes'}
+   H1 vs H4: {'device log': 'never', 'MFA log': 'never', 'instruction record with timestamp': 'sometimes', 'admin change log': 'always'}
+   H2 vs H3: {'device log': 'sometimes', 'MFA log': 'sometimes', 'instruction record with timestamp': 'sometimes', 'admin change log': 'sometimes'}
+   H2 vs H4: {'device log': 'never', 'MFA log': 'never', 'instruction record with timestamp': 'sometimes', 'admin change log': 'always'}
+   H3 vs H4: {'device log': 'sometimes', 'MFA log': 'sometimes', 'instruction record with timestamp': 'never', 'admin change log': 'sometimes'}
+   H1 vs H3 with device and MFA logs together: sometimes
+   H1 vs H3 with all four records together: sometimes
+PASS XC2: an authorised-instruction account fits the revocation only with an instruction produced after the decision (a retrospective narrative); device and MFA logs separate a knowing violation from a compromised account only sometimes, even together (a compromised own device with no MFA leaves them underdetermined), and so do all four records together
+XC3: combinations (justified, causal, retrospective) realised: 8 of 8 after 18 random instances
+PASS XC3: justification, causal adequacy and retrospective status are independent grades (all 8 combinations occur); with one rule, justified and causal coincide
+XC4 CEO: misconduct account survives the reversal alone: True (only with later exculpatory evidence: ['exculp']); after the verified fact 'complied with the instruction': False
+PASS XC4: a reversal alone does not refute the misconduct account; the verified fact of compliance does
+RESULT PASS

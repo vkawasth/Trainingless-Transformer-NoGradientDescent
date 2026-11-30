@@ -1,0 +1,29 @@
+QC1 solutions of f_i g_j = c + <m_k, w>: [{c: 1/6, f1: 1/2, g1: 1/3, g2: 1/3, w1: 0, w2: 0}]
+PASS QC1: coefficients torus-equivalent to constant  <=>  uniform margins (1/2,1/2 | 1/3,1/3,1/3)
+QC2 critical points (x, y, value, Hessian):
+    -1 -1 -2 -4
+    -1 1 -2 -4
+    1 -1 -2 -4
+    1 1 6 12
+    -1/2 + sqrt(3)*I/2 -1/2 + sqrt(3)*I/2 -3 -3/2 - 3*sqrt(3)*I/2
+    -1/2 - sqrt(3)*I/2 -1/2 - sqrt(3)*I/2 -3 -3/2 + 3*sqrt(3)*I/2
+    value multiplicities: {-2: 3, 6: 1, -3: 2}
+PASS QC2: uniform margins = semisimple coalescence point of type (1,3,2): values 6, -2 (x3), -3 (x2)
+chi (our collection ['O_E1(-1)', 'O_E2(-1)', 'O_E3(-1)', 'O', 'O(H)', 'O(2H)'] ): [[1, 0, 0, -1, -1, -1], [0, 1, 0, -1, -1, -1], [0, 0, 1, -1, -1, -1], [0, 0, 0, 1, 3, 6], [0, 0, 0, 0, 1, 3], [0, 0, 0, 0, 0, 1]]
+    depth 1: 4 Gram matrices (up to signs)
+    depth 2: 12 Gram matrices (up to signs)
+    depth 3: 33 Gram matrices (up to signs)
+    depth 4: 85 Gram matrices (up to signs)
+    depth 5: 207 Gram matrices (up to signs)
+    depth 6: 495 Gram matrices (up to signs)
+    depth 7: 1174 Gram matrices (up to signs)
+    depth 8: 2784 Gram matrices (up to signs)
+    depth 9: 6658 Gram matrices (up to signs)
+QC3 first block collection: braid word (left mutations sigma_i, i = 0..4) [2, 1, 0, 3, 2, 1, 1, 2, 3] block sizes (1, 3, 2)
+    Gram: [[1, -2, -2, -2, 3, 3], [0, 1, 0, 0, -1, -1], [0, 0, 1, 0, -1, -1], [0, 0, 0, 1, -1, -1], [0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 1]]
+PASS QC3: the braid orbit of our collection contains a block collection with blocks (2,3,1) or (1,3,2), the cluster order of CDG at the uniform point
+QC4 row-0 cells [0, 1, 2] row-1 cells [3, 4, 5] exponent sums [(0, 0), (0, 0)]
+PASS QC4: the Study 92 triangles {a0,a1,a2}, {a3,a4,a5} are the two rows of the table (two inscribed triangles of the hexagon)
+QC5 degree of grad W at infinity per orthant (sx, sy): {(1, 1): 1, (1, -1): -1, (-1, 1): -1, (-1, -1): -1}
+PASS QC5: every sign orthant holds a real critical point for all positive coefficients; so >= 4 of the 6 are real and the non-real ones form at most one conjugate pair (no non-conjugate merges on real margins)
+RESULT PASS {'QC1': True, 'QC2': True, 'QC3': True, 'QC4': True, 'QC5': True}

@@ -1,0 +1,12 @@
+MA1 rank[1;V]=3, contrasts annihilate it and are independent; u(margins) = [L*(1 - 2*f1), L*(-g1 + g2), L*(-g1 - 2*g2 + 1)] ; gauge residuals are contrast combinations: [True, True, True]
+PASS MA1: the mirror's critical geometry depends on the evidence only through u = L(f2-f1, g2-g1, g3-g2)
+MA2 disc_x factors (degree, multiplicity): [(1, 2), (2, 4), (16, 1)]  disc_y factors: [(1, 2), (2, 4), (16, 1)]  common: [2, 16]
+MA2 on u_r = 0 (40 random points): distinct points [6]  min distance 1.0315  min relative |Hessian| 0.00528
+PASS MA2: critical points collide only on the degree-16 factor D16 = 0; u_r = 0 (p = qr) is a coordinate coincidence, not a fold
+MA3 grid points in the ball |u|<=12: 904960; counts {-1: 56014, 4: 544362, 6: 304584}
+MA3 40-digit spot check at 200 random ball points: disagreements 0
+MA3 neighbour pairs: N changes 34637, D16 sign changes 34637, both 34637
+PASS MA3: the number of real critical points (4 or 6) changes exactly across the fold surface D16 = 0
+MA4 positive-orthant count: {1: 848946}  at N=6, mixed orthants holding 3: {1: 304584}
+PASS MA4: exactly one critical point in the positive orthant everywhere; the selector branch never folds
+RESULT PASS

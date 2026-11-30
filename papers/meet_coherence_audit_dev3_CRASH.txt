@@ -1,0 +1,1 @@
+2026-11-27 dev run 3: MT1-MT3 PASS, then crash in MT4 (matrix + int); no output file written

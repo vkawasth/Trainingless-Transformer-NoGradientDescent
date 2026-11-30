@@ -1,0 +1,10 @@
+MA1 rank[1;V]=3, contrasts annihilate it and are independent; u(margins) = [L*(1 - 2*f1), L*(-g1 + g2), L*(-g1 - 2*g2 + 1)] ; gauge residuals are contrast combinations: [True, True, True]
+PASS MA1: the mirror's critical geometry depends on the evidence only through u = L(f2-f1, g2-g1, g3-g2)
+MA2 disc_x factors (degree, multiplicity): [(1, 2), (2, 4), (16, 1)]  disc_y factors: [(1, 2), (2, 4), (16, 1)]  common: [2, 16]
+FAIL MA2: real critical points collide only on D16 = 0 (the factors p = qr, i.e. u_r = 0, and p = r are projection artefacts)
+MA3 grid 121^3 on [-12,12]^3: counts {-1: 23, 4: 1122432, 6: 649106}
+MA3 neighbour pairs: N changes 62465, D16 sign changes 62465, both 62465
+PASS MA3: the number of real critical points (4 or 6) changes exactly across the fold surface D16 = 0
+MA4 positive-orthant count: {0: 14594, 1: 1756903, 2: 41}  at N=6, mixed orthants holding 3: {0: 14088, 1: 635018}
+FAIL MA4: exactly one critical point in the positive orthant everywhere; the selector branch never folds
+RESULT FAIL

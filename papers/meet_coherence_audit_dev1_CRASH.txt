@@ -1,0 +1,1 @@
+2026-11-27 meet_coherence_audit dev run 1 crashed before any check (rank helper given plain lists); no output written

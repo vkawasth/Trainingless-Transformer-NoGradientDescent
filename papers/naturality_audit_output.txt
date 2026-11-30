@@ -1,0 +1,16 @@
+PASS NU1: independence is natural for all stochastic pre- and post-processing; naturality under the single map X -> point forces independence; leximin is not natural
+PASS NU2: identities plus reset arrows form a category, and 1 -> I, R_pq -> independence is a strict functor
+NU4 ordering a<=b<=c: defect = (2*c - 1)/(4*(a - 1)*(b - 1))  [impossible: (1-2b) = 2(1-b)]
+NU4 ordering a<=c<=b: defect = (2*b**2 - 2*b + c)/(4*b*(a - 1)*(b - 1))  [c(1-2b)^2 < 2b(1-b)(1-2c)]
+NU4 ordering b<=a<=c: defect = (2*a - b)*(2*c - 1)/(4*a*(a - 1)*(b - 1))  [b = 2a > a]
+NU4 ordering b<=c<=a: defect = -(2*a - 1)*(b - 2*c)/(4*a*(a - 1)*(b - 1))  [b = 2c > c]
+NU4 ordering c<=a<=b: defect = c*(a + 2*b**2 - 2*b)/(4*a*b*(a - 1)*(b - 1))  [a(1-2b)^2 < 2b(1-b)(1-2a)]
+NU4 ordering c<=b<=a: defect = c*(2*a - 1)/(4*a*(a - 1)*(b - 1))  [impossible: (1-2b) = 2(1-b)]
+NU4: closed forms of t* and lambda agree with enumeration; lambda = 0 iff an argument is 1/2; sign flips under relabelling; exact check on grids: exceptions 0
+PASS NU4: for strictly positive binary laws, leximin composes iff p or r is uniform (effect-scalar proof, every step checked)
+PASS NU3: for non-uniform binary p the intersection of V_pqr(lex) over q, r is {p} (quotient collapses to the codiscrete category); for uniform p it is the whole simplex
+NU5 (computed, float LP; not a check) (2, 3, 2): {'triples': 150, 'compose': 89, 'uniform_endpoint': 89, 'compose_given_uniform': 89, 'compose_without_uniform': 0, 'lex_pr_is_independence_when_composing': 89}
+NU5 (computed, float LP; not a check) (3, 3, 3): {'triples': 120, 'compose': 71, 'uniform_endpoint': 71, 'compose_given_uniform': 71, 'compose_without_uniform': 0, 'lex_pr_is_independence_when_composing': 71}
+PASS NU6: every kernel is K = J_q + E with E 1 = 0, p E = 0, and K_pq K_qr = J_r + E_pq E_qr exactly
+NU7 (computed, float; not a check) 3 -> 3 -> 3 leximin: first-order (E) and second-order (Lambda^2 = det) composition: {'E_equal': 0, 'det_equal': 19, 'det_equal_without_E': 19, 'n': 60, 'det_equal_both_zero': 19}
+RESULT PASS

@@ -1,0 +1,3 @@
+PASS FN1: 200 pairs of distinct 2x3 couplings with equal margins have identical mirror coefficients and contrasts
+PASS FN2: 200 Markov gluings (2-4 point spaces): the composite lies in Pi(p, r); composition preserves endpoints
+RESULT PASS

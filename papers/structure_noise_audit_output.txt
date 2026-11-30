@@ -1,0 +1,5 @@
+PASS PV1: E[eps_i ^ eps_j] = Alt(C_ij) on 30 random finite laws; a common shock (C symmetric, nonzero) gives expected wedge 0; directional noise eps_2 = R eps_1 gives {(0, 1): '5/2', (1, 2): '-1', (0, 2): '-1'} = Alt(C)
+PASS PV2: E[a1^a2^a3] = p1^p2^p3 + Alt(C12)^p3 - Alt(C13)^p2 + p1^Alt(C23) + E[eps1^eps2^eps3] (20 random laws, mean-zero noise); under a global sign flip the pure-noise volume vanishes but the two-noise terms survive (example contamination {(0, 1, 2): '1'}); under per-branch sign flips E[a1^a2^a3] = p1^p2^p3 exactly
+PASS PV3: independent mean-zero noise: E|eps ^ eps'|^2 = tr S tr S' - tr(S S') > 0 (20 laws): a nonzero wedge in one observation is no evidence of structure
+PASS PV4: additive three-action design: Delta_123 = 0 but d1^d2^d3 = ['1/8000']; pure three-way design: Delta_123 = d123 != 0 but every main effect is 0, so the wedge is 0 (both designs are valid laws)
+PASS PV5: with orientation-free noise the mean signed volume equals the designer's own mean oriented effect: a random sign (q = 1/2) hides the orientation exactly by giving it up; q = 3/4 and q = 1 leave 1/2 and 1 of it visible

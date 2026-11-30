@@ -1,0 +1,10 @@
+MG1: exponents V = [(1, 1), (-1, 0), (0, -1), (-1, -1), (1, 0), (0, 1)]; psi(b1) = psi(b2) = b'; kernel 0/1; pulled-back characters {(0, 0): (1, 1), (0, 1): (-1, -1), (1, 0): (-1, -1), (1, 1): (1, 1)} = sum of merged ev_z: True
+PASS MG1: a column merge gives an integer kernel, a lattice map of moves, and the torus map tau(y1, y2) = y1 y2
+MG2: W' o tau = a0*y1*y2 + a1*a2/(y1*y2) + a3/(y1*y2) + a4*a5*y1*y2
+PASS MG2: W' o tau multiplies the terms of merged cells where W adds them; W' o tau != W (exact difference identified)
+MG3 (computed): 2x3 at f = [0.4, 0.6], g = [0.2, 0.3, 0.5], L = 10.0: 5 critical points; merged 2x2 has 2 (Y = +-0.864494)
+MG3: |tau(z) - nearest Crit(W')| for the 6 critical points: ['0.0826', '0.399', '0.399', '0.205', '0.275']
+MG3: positive critical point z+ = (1.063159, 0.890860); tau(z+) = 0.947125 vs Y+ = 0.864494; values W(z+) = 1.398889, W'(Y+) = 0.791113
+FAIL MG3: tau maps no critical point of W to a critical point of W' at these margins; positive critical points and critical values do not correspond
+PASS MG4: on each merged group the merge replaces the tropical sum (max of the two terms) by the tropical product (their sum); the tropical skeletons therefore differ (by construction, checked symbolically in MG2)
+RESULT FAIL

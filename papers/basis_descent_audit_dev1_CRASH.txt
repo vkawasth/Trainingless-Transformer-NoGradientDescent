@@ -1,0 +1,1 @@
+2026-11-27 basis_descent_audit dev run 1 crashed (float resultant in sympy); no output

@@ -1,0 +1,13 @@
+dP6 collection ['O_E1(-1)', 'O_E2(-1)', 'O_E3(-1)', 'O', 'O(H)', 'O(2H)']
+chi = [[1, 0, 0, -1, -1, -1], [0, 1, 0, -1, -1, -1], [0, 0, 1, -1, -1, -1], [0, 0, 0, 1, 3, 6], [0, 0, 0, 0, 1, 3], [0, 0, 0, 0, 0, 1]]
+S = chi^-1 chi^T: charpoly (t - 1)**6  (S-I)^3 = 0: True  (S-I)^2 != 0: True
+PASS AR1: Serre on K_0(dP6) is unipotent of index 3
+trees on 6 vertices: 6; cases (tree x orientation x signs): 6144; distinct charpolys of chi^-1 chi^T: 6; equal to (t-1)^6: 0
+    (t - 1)**2*(t + 1)**2*(t**2 - t + 1)
+    (t - 1)**2*(t**4 + t**3 + t**2 + t + 1)
+    (t - 1)**2*(t**4 + t**3 - t**2 + t + 1)
+    (t - 1)**4*(t**2 + 3*t + 1)
+    (t**2 - t + 1)*(t**4 - t**2 + 1)
+    t**6 - t**5 + t**4 - t**3 + t**2 - t + 1
+PASS AR2: no tree Euler form on 6 vertices has unipotent chi^-1 chi^T
+RESULT PASS

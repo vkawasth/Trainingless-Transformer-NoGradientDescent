@@ -1,0 +1,7 @@
+PASS SF1: the phase average of |A1 D_q^{-1/2} A2|^2 equals Markov gluing exactly (symbolic, Z_4 phases, 2-2-2 and 2-3-2)
+PASS SF2: the row/column phase torus has the margin map as moment map, so a coupling torus projects to the product fibre over (p, q)
+FAIL SF3: max-entropy selection p (x) q preserves Markov gluing exactly but not identities (a semifunctor)
+PASS SF4: a composite through a smaller object has rank below the identity's: no selection is a functor across objects of different sizes
+SF5 counterexample: p=(17/20,3/20), q=(17/20,3/20), r=(7/20,13/20): lex(p,q) o lex(q,r) = [['49/170', '191/340'], ['21/340', '3/34']], lex(p,r) = [['11/40', '23/40'], ['3/40', '3/40']]
+PASS SF5: leximin selection (the tropical, Floer-selected fibre) does not preserve composition; exact rational counterexample
+RESULT FAIL

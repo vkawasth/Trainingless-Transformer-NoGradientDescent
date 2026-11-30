@@ -1,0 +1,22 @@
+VF1: 91 games (K <= 7): max |escape - C(K-m,k)/C(K,k)| = 6.66e-16
+PASS VF1: against a fabricator free to choose any m of K facets, uniform k-subset checking is minimax-optimal; escape = C(K-m,k)/C(K,k)
+VF2: m = 1, 20000 random policies: least-checked rate <= B / sum c always: True
+VF2: m = 2, costs (1,1,100), budget 51.0: equal rates 0.5 give escape 0.2500; best (q,q,q3) on a grid: escape 0.0000 at q = 1.000, q3 = 0.4900
+PASS VF2: with one lie needed, equal check rates are optimal whatever the costs; with two or more, equal rates are not optimal
+VF3: 400 random instances: 227 with a route through unverifiable facets only (detection 0 even checking everything), 154 without (checking all verifiable facets detects)
+PASS VF3: verification can bound fabrication only if every route to the target decision crosses a verifiable facet
+VF4 procurement: truths in H2-H4 with B winning: 6; minimal lie-sets for defending H1: [('re-test A',)]
+VF4: guaranteed detection by budget (costs: sheets 1, criteria log 1, communications 3, re-test 5): {1: np.float64(-0.0), 2: np.float64(-0.0), 3: np.float64(-0.0), 4: np.float64(-0.0), 5: np.float64(1.0), 6: np.float64(1.0)}
+VF4: detection by budget if the truth is known to lie in one world: {'H2': {1: np.float64(-0.0), 3: np.float64(-0.0), 5: np.float64(1.0)}, 'H3': {1: np.float64(1.0), 3: np.float64(1.0), 5: np.float64(1.0)}, 'H4': {1: np.float64(1.0), 3: np.float64(1.0), 5: np.float64(1.0)}}
+PASS VF4: defending 'genuine failure' requires falsifying the re-test of A in every world; detection is 0 below its cost and 1 from it on; cheap records catch changed criteria but never inconsistent application
+VF5 access: truth = knowing violation, MFA approved by the employee; minimal lie-sets of the alternative accounts: [('MFA log',), ('admin change log',), ('instruction record',)]
+VF5: guaranteed detection by budget (device and MFA logs 1, instruction record and admin log 2): {0: np.float64(-0.0), 1: np.float64(-0.0), 2: np.float64(0.333333), 3: np.float64(0.5), 4: np.float64(0.666667), 5: np.float64(1.0)}
+VF5: same truth but no MFA prompt: minimal lie-sets [()]
+PASS VF5: each alternative account needs one lie on a different log; detection rises with budget to 1 at cost 5; with no MFA prompt the compromised-account story needs no lie and no budget detects it
+KC1: 60 random true tables x all pairs of disclosure sets from (r1, c1, n11, n21): credal sets shrink and identification is upward closed: True
+PASS KC1: disclosure -> credal set is order-reversing; the states at which a decision is identified form an up-set, so a visible decision reveals an up-set of disclosures
+KC2: truth n = (5, 5, 6, 4) (RD -0.10); fabricated n = (8, 2, 3, 7) (RD +0.50) has the true margins: passes every margin check True
+PASS KC2: a fabricated cell count consistent with the true margins passes every margin check; only verifying the cell (or a statistic that moves with it) can detect it
+KC3: band of RD under the public margins [-0.90, +0.90]; under the explanation [+0.50, +0.50]; records that must move to flip 'adopt': 2
+PASS KC3: on a table, an explanation's content is the shrinkage of the decision band and its robustness the number of records between it and the threshold (here: band 1.8 -> a point at +0.5, two records)
+RESULT PASS

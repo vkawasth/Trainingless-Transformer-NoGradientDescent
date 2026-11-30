@@ -1,0 +1,6 @@
+PASS OE1: for a binary source the transported effect vanishes iff the edge is independence; a = (first row of E) / p_2
+PASS OE2: a path 3 -> 2 -> 3 through a binary vertex has rank <= 1 and zero second exterior power; area needs branching
+PASS OE3: centre relabelling multiplies every wedge by sign(sigma); flipping a source's orientation flips its wedges
+OE4: effects a_i = [[5/24, -5/24, 0], [2/15, -2/15, 0], [0, -1/5, 1/5]]; degree 1 = [41/120, -13/24, 1/5]; wedges (cyclic) = {(0, 1): 0, (1, 2): -2/75, (2, 0): 1/24}; degree 2 total = 3/200
+PASS OE4: two nonzero collinear branch effects have zero wedge; a branch in a new direction contributes area
+RESULT PASS

@@ -1,0 +1,16 @@
+XG1-XG4: 300 random finite instances (2-4 facets, 2-3 values, 2-3 decisions, seed 20261126)
+FAIL XG1: claims -> admissible states is antitone; sufficiency is upward closed; E -> E cap F_y antitone
+PASS XG2: true claims are always compatible with the decision and glue across sources
+XG3 example: false on m=2 of K=10 facets, k=3 verified at random -> detection probability 8/15 = 0.533
+PASS XG3: an informed fabricator always finds a compatible, sufficient, gluing explanation when the fibre meets the verified facts
+PASS XG4: a fixed rule on unchanged evidence gives one decision (a reversal needs an evidence change or a rule change)
+XG5 case 1: absence-of-evidence likelihood ratio (monkey : not monkey) after n negative monkeys, pi = 1/20, s = 9/10: [(0, 1.0), (10, 0.631), (30, 0.2512), (65, 0.0501), (100, 0.01)] ; n needed for ratio <= 1/20: 66
+XG5 case 1: cleavage-site feature, likelihood ratio laboratory : natural = p_lab / p_nat with p_nat = 1: ['1/2', '1']
+XG5 case 1: priors in a credal grid (81); after refuting 'monkey', the lab is the unique favourite in 15: exactly those where the prior already favoured it
+FAIL XG5: an unstated denominator has guaranteed content 0 (65 negatives needed for a 20:1 ratio here); 'artificial' adds no support when natural strains carry the feature; refuting one source does not select another
+XG6 case 2: states 96, states giving (oust, reinstate): 18
+   official (misconduct, no change of control): compatible True; with conceded exculpatory evidence: compatible True, sufficient True
+   takeover explanation: compatible True, sufficient False; load-bearing claims ['c1', 'c2', 'conduct', 'instr', 'know']; idle []
+   minimal sufficient sub-explanations of the takeover account: []
+FAIL XG6: the official account fails the history unless it concedes exculpatory evidence; the takeover account is sufficient, carried by the two control changes and compliance; knowledge and the instruction are idle
+RESULT FAIL

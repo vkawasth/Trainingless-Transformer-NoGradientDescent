@@ -1,0 +1,21 @@
+XG1-XG4: 300 random finite instances (2-4 facets, 2-3 values, 2-3 decisions, seed 20261126)
+PASS XG1: claims -> admissible states is antitone; sufficiency is upward closed; E -> E cap F_y antitone
+PASS XG2: true claims are always compatible with the decision and glue across sources
+XG3 example: false on m=2 of K=10 facets, k=3 verified at random -> detection probability 8/15 = 0.533
+PASS XG3: an informed fabricator always finds a compatible, sufficient, gluing explanation when the fibre meets the verified facts
+PASS XG4: a fixed rule on unchanged evidence gives one decision (a reversal needs an evidence change or a rule change)
+XG5 case 1: absence-of-evidence likelihood ratio (monkey : not monkey) after n negative monkeys, pi = 1/20, s = 9/10: [(0, 1.0), (10, 0.631), (30, 0.2512), (65, 0.0501), (100, 0.01)] ; n needed for ratio <= 1/20: 66
+XG5 case 1: cleavage-site feature, likelihood ratio laboratory : natural = p_lab / p_nat with p_nat = 1: ['1/2', '1']
+XG5 case 1: priors in a credal grid (81); after refuting 'monkey', the lab is the unique favourite in 15: exactly those where the prior already favoured it
+PASS XG5: an unstated denominator has guaranteed content 0 (66 negatives needed for a 20:1 ratio here); 'artificial' adds no support when natural strains carry the feature; refuting one source does not select another
+XG6 case 2: states 96, states giving (oust, reinstate): 18
+   official (misconduct, no change of control): compatible only on states with later evidence ['exculp']; with conceded exculpatory evidence: compatible True, sufficient True
+   takeover explanation: compatible True, sufficient True; load-bearing claims ['c1', 'c2', 'conduct', 'new']; idle ['instr', 'know']
+   minimal sufficient sub-explanations of the takeover account: [('c1', 'c2', 'conduct', 'new')]
+PASS XG6: the official account fits the history only if exculpatory evidence arrived later (which retracts it); the takeover account is sufficient, carried by the control changes and compliance; knowledge and the instruction are idle
+XG7: random instances 300; instances where correcting a constraint revived a refuted explanation: 105
+XG7 case 2: after C1 = (instruction existed, CEO complied): official account admissible False; takeover account admissible True
+PASS XG7: adding constraints only removes explanations and keeps sufficiency; correcting one can revive them; in case 2 the new facts refute the official account and keep the takeover account
+XG8 case 2: verifying one facet separates official from takeover: {'c1': 'always', 'c2': 'never', 'conduct': 'always', 'instr': 'never', 'know': 'sometimes', 'new': 'always'}
+PASS XG8: verifying T can separate two explanations iff their admissible projections on T differ, and always separates iff they are disjoint; in case 2 board control at t1 or the CEO's conduct separates the accounts for every outcome, control at t2 never, and knowledge only sometimes: it can refute the takeover account through an idle claim
+RESULT PASS
