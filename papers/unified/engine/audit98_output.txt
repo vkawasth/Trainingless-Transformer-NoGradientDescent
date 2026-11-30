@@ -1,0 +1,4 @@
+PASS TH1: winding of the boundary image = signed preimage count for 12 random points on three disk maps (z^2 + c, a fold, a reflection): [('fold', np.int64(0)), ('reflection', np.int64(-1)), ('z^2 + c', np.int64(2))]
+PASS TH2: a square of side 6.5 rad (slightly more than one fundamental domain) has torus degree 1 away from its 0.2 rad overlap strips, its double traversal degree 2, and a lattice translate of the loop gives the same degrees
+PASS TH3: Arg winding of the six vanishing cycles: [[-0.0001, -0.0001], [0.0001, -0.0002], [-0.0005, 0.0005], [0.0004, -0.0004], [0.0001, -0.0001], [0.0006, -0.0006]] (all (0, 0) to 1e-2: null-homologous, as boundaries of disks)
+PASS TH4: stalk Euler characteristics of kappa(F_i) are constant on each big face, (lower, upper) = [(-1, 0), (-1, 0), (1, 0), (0, 0), (0, 0), (0, 1)]; deep-interior samples (80 x 80 grid, margin 0.5 rad): 1128 lower, 1081 upper

@@ -1,0 +1,6 @@
+thimble 1: lower: 0 (1.000); upper: -1 (1.000); predicted chi under the swapped labeling (lower, upper) = (0, -1)
+thimble 2: lower: 0 (0.996), 1 (0.004); upper: 0 (0.002), 1 (0.998); predicted chi under the swapped labeling (lower, upper) = (0, -1)
+thimble 3: lower: 0 (1.000); upper: 1 (1.000); predicted chi under the swapped labeling (lower, upper) = (0, 1)
+thimble 4: lower: 0 (1.000); upper: 0 (1.000); predicted chi under the swapped labeling (lower, upper) = (0, 0)
+thimble 5: lower: 0 (1.000); upper: 0 (1.000); predicted chi under the swapped labeling (lower, upper) = (0, 0)
+thimble 6: lower: 1 (1.000); upper: 0 (1.000); predicted chi under the swapped labeling (lower, upper) = (1, 0)

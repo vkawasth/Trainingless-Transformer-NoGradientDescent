@@ -1,0 +1,10 @@
+c=0.0: accuracy 0.861  sensitivity 0.861  specificity nan  closure after round 2 0.000 (perfect-detection forecast 0.000)  missed-at-round-1 0.145
+c=0.3: accuracy 0.769  sensitivity 0.754  specificity 1.000  closure after round 2 0.105 (perfect-detection forecast 0.133)  missed-at-round-1 0.221
+c=0.6: accuracy 0.785  sensitivity 0.674  specificity 0.975  closure after round 2 0.539 (perfect-detection forecast 0.593)  missed-at-round-1 0.313
+c=0.9: accuracy 0.829  sensitivity 0.494  specificity 0.984  closure after round 2 0.833 (perfect-detection forecast 0.970)  missed-at-round-1 0.558
+c=1.0: accuracy 0.876  sensitivity 0.391  specificity 0.980  closure after round 2 0.890 (perfect-detection forecast 1.000)  missed-at-round-1 0.822
+c=0.0: final CM error [0.211 0.088 0.158 0.105]  DM error [1. 1. 1. 1.]  ideal-line angle median nan deg max nan  blind junction round-0 true volume max 0.104 n 25
+c=0.3: final CM error [0.263 0.404 0.404 0.298]  DM error [0.965 0.877 0.895 0.842]  ideal-line angle median 1.7 deg max 6.2  blind junction round-0 true volume max 0.104 n 25
+c=0.6: final CM error [0.298 0.263 0.263 0.105]  DM error [0.754 0.404 0.509 0.175]  ideal-line angle median 2.3 deg max 18.9  blind junction round-0 true volume max 0.104 n 25
+c=0.9: final CM error [0.228 0.07  0.175 0.07 ]  DM error [0.351 0.105 0.14  0.07 ]  ideal-line angle median 2.2 deg max 18.9  blind junction round-0 true volume max 0.104 n 25
+c=1.0: final CM error [0.14  0.053 0.158 0.088]  DM error [0.158 0.088 0.123 0.07 ]  ideal-line angle median 2.2 deg max 18.9  blind junction round-0 true volume max 0.104 n 25

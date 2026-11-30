@@ -1,0 +1,8 @@
+thimble 1: degree values on deep lower [0], deep upper [-1]; all values on the grid [-1, 0]
+thimble 2: degree values on deep lower [0, 1], deep upper [0, 1]; all values on the grid [0, 1]
+thimble 3: degree values on deep lower [0], deep upper [1]; all values on the grid [-1, 0, 1]
+thimble 4: degree values on deep lower [0], deep upper [0]; all values on the grid [-1, 0, 1]
+thimble 5: degree values on deep lower [0], deep upper [0]; all values on the grid [0, 1]
+thimble 6: degree values on deep lower [1], deep upper [0]; all values on the grid [0, 1, 2, 3]
+FAIL Q1: (calibration) each thimble's degree is constant on the deep interior of each big face (12 thimble-face cases)
+FAIL Q2: |degree| pattern on the two big faces equals the Study 97 prediction under one labeling of the faces: observed (lower, upper) [None, None, None, None, None, None]; predicted |chi| [(1, 0), (1, 0), (1, 0), (0, 0), (0, 0), (0, 1)]; identity labeling False, swapped labeling False

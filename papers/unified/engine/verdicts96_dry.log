@@ -1,0 +1,6 @@
+FAIL P1: (calibration) CM specificity pooled over rounds 1-2 and all c: 0.174 (>= 0.90)
+PASS P2: (calibration) CM round-0 sensitivity: 0.772 (>= 0.75)
+FAIL P3: every never-broadcast junction has round-0 true normalized Fisher volume <= 2 tau = 0.2: 2 junctions, max 0.304
+PASS P4: closure after round 2 below the perfect-detection forecast at c = 0.9 and 1: c=0.9: 0.930 < 0.970, c=1.0: 0.965 < 1.000
+FAIL P5: the country maker's view is closer to the emergent country than the decision maker's at c = 0, 0.3, 0.6: c=0.0: CM 0.140 vs DM 1.000, c=0.3: CM 0.211 vs DM 0.789, c=0.6: CM 0.649 vs DM 0.263
+FAIL P6: median Fisher angle between the emergent closure line and the ideal line, over junctions closed after round 2: c=0.3: 12.232072463835781, c=0.6: 15.4040282571581, c=0.9: 16.19470751740121, c=1.0: 18.984930026049593 deg (<= 5)

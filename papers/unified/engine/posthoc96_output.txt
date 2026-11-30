@@ -1,0 +1,4 @@
+Arkansas-Mississippi-Tennessee: angle 23.8 deg, first broadcast round 1, round-0 true volume 0.830, CM volume 0.830
+Montana-North Dakota-South Dakota: angle 57.5 deg, first broadcast round 1, round-0 true volume 0.699, CM volume 0.745
+all 50 broadcast junctions: angles > 10 deg: 2; quartiles [1.13, 2.2, 3.89]
+eigen-gap of the ideal line problem: the two outliers [np.float64(0.235), np.float64(0.02)]; ranks among 50 [6, 1] (1 = smallest); median gap 0.643

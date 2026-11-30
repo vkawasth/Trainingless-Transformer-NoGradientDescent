@@ -1,0 +1,6 @@
+P2 O(a), a = -2..2, sigma = 1: 5 objects, 25 ordered pairs, mismatches 8; first [('O(-2)', 'O(1)', {0: 12}, {0: 10}), ('O(-2)', 'O(2)', {0: 19}, {0: 15}), ('O(-1)', 'O(1)', {0: 7}, {0: 6})]
+P2 O(a), a = -2..2, sigma = -1: 5 objects, 25 ordered pairs, mismatches 0
+P1xP1 O(a,b), nef and anti-nef, sigma = 1: 7 objects, 49 ordered pairs, mismatches 0
+P1xP1 O(a,b), nef and anti-nef, sigma = -1: 7 objects, 49 ordered pairs, mismatches 0
+F1 with the torsion object O_E(-1) = cone(O(-H) -> O(E-H)), sigma = -1: 6 objects, 36 ordered pairs, mismatches 0
+time 126 s

@@ -1,0 +1,4 @@
+position 1: critical value (-1.453578+2.517671j), points 16310, steps 1924, fibre residual 9.3e-13, Arg winding [0.0, 0.0001], 4 s
+position 2: critical value (2.907156+0j), points 14572, steps 1735, fibre residual 8.5e-13, Arg winding [-0.0, -0.0], 3 s
+position 3: critical value (-1.453578-2.517671j), points 18565, steps 2140, fibre residual 9.0e-13, Arg winding [-0.0, -0.0001], 6 s
+EXIT 0

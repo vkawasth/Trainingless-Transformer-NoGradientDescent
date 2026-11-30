@@ -1,0 +1,10 @@
+PASS P1: (calibration) DM borders: 104/107 recall 0.972, 109 called, FDP 0.046
+PASS P2: (calibration) point contacts called as borders: []
+PASS P3: DM topological junctions: 51/57 recall 0.895, 51 triangles, FDP 0.000
+PASS P4: CM data junctions: 46/57 recall 0.807, 46 called, FDP 0.000
+PASS P5: DM topological recall 0.895 vs CM data recall 0.807
+PASS P6: tampering: 3/4 recall 0.750, 3 flagged, FDP 0.000; tampered bridges [] (not flagged: True); tampered = [('Kentucky', 'West Virginia'), ('New York', 'Pennsylvania'), ('Colorado', 'Utah'), ('California', 'Oregon')]
+PASS P7: A^(2) p = 0.0050 (DM), A^(3) p = 0.0050 (CM), kappa = 7.56e+08, round trip 7.21e-14
+REPORT quadripoint: CM triples inside Four Corners called []; triangles of G_DM inside Four Corners []
+REPORT missed borders: [('Kentucky', 'Missouri'), ('Kentucky', 'West Virginia'), ('Tennessee', 'Virginia')]
+REPORT false borders: [('Arkansas', 'Oregon'), ('Connecticut', 'Louisiana'), ('Idaho', 'Indiana'), ('Kentucky', 'Vermont'), ('Nevada', 'Pennsylvania')]

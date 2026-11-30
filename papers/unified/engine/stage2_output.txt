@@ -1,0 +1,6 @@
+thimble 1: deep lower [1], deep upper [0]; all values [0, 1]
+thimble 2: deep lower [0], deep upper [0]; all values [0, 1]
+thimble 3: deep lower [0], deep upper [1]; all values [0, 1, 3]
+PASS S1: (calibration) the three transported loops lie on the fibre (residual < 1e-6) and have Arg winding (0, 0)
+PASS S2: (calibration) each thimble's degree is constant on the deep interior of each big face
+PASS S3: the ordered |degree| sequence [(1, 0), (0, 0), (0, 1)] (positions by increasing arg(v - s0), up to cyclic rotation) equals the sequence of (O(a), O(a+1), O(a+2)) under exactly one labeling: identity matches a = [], swap matches a = [-1] -> swap
