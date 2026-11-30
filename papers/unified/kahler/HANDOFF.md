@@ -3006,3 +3006,391 @@ cylindrical cocores: GPS defer it "similar to [43, sec 6.2]", Sylvan calls it ex
   collision box (crossing sigma, loop sigma^2; stray glyph removed); caustic box (A2 fold, sigma^3, <V,V'> = +-1, side by convention);
   Stokes 'intersections: computed'; escape loci (3x3); vanishing cycle; duplicate labels replaced (Hypotheses J_k; one cut per independent
   cycle); legend ('one state seen in every layer'). Caption states AI origin and corrections. 513 pp.
+
+## 137. Study 93 converted (not registered) after a theorem audit; part 5 corrected; prop:subtorus, prop:anchor -- text + exploratory
+- Calibration: the 2x3 subtable is not a face of the 3x4 mirror (old exponents affinely independent, rank 5); stacked table not Cayley;
+  correct relation prop:subtorus (W_big o iota = W_small + const; checked to 4e-16 on 5 shapes). Ring-of-sources: masks caught by CF > 0 in
+  <= 6/100 rings; anchor always; prop:anchor (CF = TV(T, H)), checked to 5e-16 on 500 cases.
+- Experiment E vacuous: for real data the live set is {positive thimble} (convexity + prop:ipfthimble + real-minimum thimble); positive
+  critical point always has the largest real value (15/15). Part 5 corrected with a dated note; "An instructional failure: what the
+  theorems already knew" with the theorem-audit table; Study 93 converted to propositions. DESIGN92 v4 (slim). Experiment A calibration
+  stopped. 515 pp.
+- Standing rule: theorem audit before every registration (forced -> proposition; vacuous -> drop; open -> register).
+
+## 138. Worked example: two agents who withhold data (lead dispersal, synthetic) -- text + exact computation, no checks run
+- sec:mcg part 6; prop:withhold (withholding widens, cannot make a wrong decision identified, CF = 0 so undetectable by compatibility,
+  maximum entropy leans to the withholding side). engine/example_lead/: lead_data.py (12 weeks, 10 burn / 14 control samples, A discloses
+  weeks 1-2 of 1-9 (its optimum), B discloses 9-12; weeks 3-8 withheld), lead_geometry.py (six real critical values per state at L = 20;
+  walks of the combined state in two orders: no events), lead_figs.py -> kahler/figLA_regions.png, figLA_ledger.png, figLA_thimbles.png,
+  figLA_thimbles3d.png. Numbers: truth (0.308, 0.575); combined h1 in [0.192, 0.317], maxent 0.244 (proceed) vs toric 0.254 (block);
+  smallest release: weeks 7, 8 -> h1 in [0.258, 0.308], block identified. 519 pp.
+
+## 139. Withheld-data summary figure + four links (2026-11-25) -- text and figure only, no checks run
+- fig:gswithhold: author's Gemini image patched by kahler/patch_gswithhold.py -> graphical_summary_withhold.png. Panel 4 redrawn
+  exactly from lead_data.py (both thresholds; witnesses at the region's corners; one toric diamond); panel 2 cards 3-4/5-6/7-8;
+  references made exact (Prop. 290, Prop. 115); panel 5 "honest data: a lift exists". Caption states AI origin and lists corrections.
+- "Three links to earlier results" paragraph in part 6: Fisher visibility (thm:determination, prop:fisher(2)); order (credal order-free;
+  selections only if recomputed; leximin not associative, thm:sec2cat(4)); smallest release = counterpart of the tamper budget (prop:tamper).
+- Quantum boundary: sec:guide "What is not claimed" (Tsirelson / Connes / Kirchberg QWEP; MIP*=RE) and a sentence after prop:lift.
+  New bib: JungeEtAl2011, Fritz2012, JNVWY2020.
+- lead_data.py docstring corrected (A discloses weeks 1-2; weeks 3-8 withheld); code unchanged. 523 pp.
+
+## 140. Study 92 theorem audit (Part E) and 3x3 ties attempt (2026-11-25) -- exploratory computations, no checks run
+- prop:galois23 (paper, after the worked example, new subsection "Study 92 after the theorem audit"): permutation monodromy of the six
+  2x3 critical points = S_6 over coefficient space and over the complexified margin family; transitivity proved (incidence bundle),
+  S_6 computer-assisted (engine/study92_groups/perm23.py, perm23_margins.py; step-halving agreement, not interval arithmetic).
+  Lesson recorded: small margin loops gave only S_5.
+- Part E is now asymmetric: membership in f.g. subgroups of B_6 is undecidable (F2 x F2 < B_6; Mihailova 1958, new bib). Surjectivity
+  only by construction; properness only by a finite quotient (Sp mod p, calib/e1burau.py).
+- Algebraic-line solver alg23.py (sextic, no continuation, crit_mp near large-radius points); calib/e1quad_cal.py, e1braid_alg.py
+  (adaptive walker), e1burau.py. Calibration seed 9211 PARTIAL: 17/23 loops; clusters at s_0, s_1, s_4 unresolved; mod-3 index 3240
+  on the partial set is NOT a result (see CALIB92_notes.md). First thing next: resolve clusters, finish all loops, rerun e1burau.
+- 3x3 ties: proof attempt failed; reduction written in the paper (tropical walls off the ties exist; the explanation would be the
+  reality pattern). Becomes registered prediction F-ties + reality-pattern prediction. DESIGN92 v5 header records the audit. 524 pp.
+
+## 141. Study 92 Part E calibration, Stages 1-4 (2026-11-25) -- exploratory, one line (seed 9211), NOT registered; no checks run
+- Stage 1 (calib/e1cluster_cal.py, e1points_build.py -> e1points_9211.json): 39 points = 24 caustics (+3) + 9 Maxwell (+2) + 6
+  large-radius (-10); total +30 = outer winding (r = 8, 32, 128). Earlier merged-cluster treatment was wrong (I had 23).
+- Safeguard: frozen 17-loop run untouched (FROZEN.txt); new loops in separate batch files (e1loops_stage2_{A,Aloc,D,B,C}.json).
+- Stage 2 (e1loops_stage2.py): A 8/8 (global step rule). First D/B/C chain hit 2 h with no loop finished (recorded failure; big loop
+  finished, exp. sum +30). Amendment CRIT=local recorded in CALIB92_notes.md BEFORE rerun; control Aloc 5/5 identical words. D 2/2,
+  B 8/8, C 8/8.
+- Stage 3 (e1stage3.py, braidtools.py with Burau pre-test): coverage 39/39 (26 new, 13 frozen); product of 39 generators (increasing ray
+  angle) = big loop, exact; both frozen cluster loops = products of the 8 generators inside, exact.
+- Stage 4 (e1burau_stage4.py; reading rule written first): S_6 image 720; mod 5 index 1 (evidence only); mod 3 index 1080 -> H != B_6
+  on this line, conditional on the step-halving generator set. Post hoc (e1stage4_structure.py): all 24 caustic generators trivial
+  mod 3; obstruction carried by the 15 Maxwell + large-radius generators.
+- Paper: dated paragraph "Calibration of Part E on one line" before the 3x3 ties paragraph. 525 pp.
+- NOT done: Stage 5 (registration). First: theorem audit -- is the mod-3 shortfall forced? Forced -> proposition; else register on fresh lines.
+
+## 142. Study 92: theorem audit, registration draft, pipeline validation (2026-11-26) -- NOT frozen, no held-out data, no checks run
+- Audit: H != B_6 not forced by local types (B_6 = <conj sigma^2, sigma^3>). Forced facts used as gates. Open structure: mod 3 H fixes a
+  line besides the radical (3-torsion subgroup of Jac(y^2 = prod(v - v_i))); Sp(4,3) level 144; candidate source Z/3 grading of the
+  hexagon (triangle A carries the near-puncture Maxwell points). Zariski-Lefschetz -> calibration numbers are sharp predictions.
+- F2 (reality pattern) failed calibration (calib/f2reality_cal.py): not registered; dated correction in the paper.
+- DESIGN92_draft.md v6: GA-E1..E4 (seeds 9241-9243, gates G1-G4), GA-F1 (seed 9202, 6 paths x L 20/30). Prefix GA unused.
+- partE/ (quad, cluster, points, loops, bigloop, analyse, run_line.sh, braidtools) and partF/walk33.py: seed-generic copies.
+  Validation on 9211: identical points and 39/39 identical braids; all numbers reproduced. Two pipeline bugs fixed (see notes).
+- Paper: "Theorem audit of the calibration finding" paragraph + F2 correction. 525 pp.
+- NEXT (needs author's go): freeze PREREG92.md (SHA-256), then run held-out E (~9 h) and F (~2 h).
+
+## 143. PREREG92 FROZEN (2026-11-26, 09:2x local) -- held-out runs started
+- engine/study92_groups/PREREG92.md + all Part E/F scripts hashed in FROZEN.txt before any held-out file existed.
+- run_all.sh (resumable): E seeds 9241, 9242, 9243 -> partE/aggregate.py; then F seed 9202 (6 paths x L 20/30) -> partF/aggregate.py.
+  Background limit 2 h per launch: relaunch ./run_all.sh until "ALL DONE" (finished steps are skipped).
+- After verdicts: ledger rows (GA prefix) only for PASS; paper Part E/F results section; failures kept.
+
+## 144. Information-geometry maps after the abstract (2026-11-26) -- figures only, no checks run
+- fig:gsmapoverview (Fig. 1): author's Gemini overview patched by kahler/patch_gsmap_overview.py (inpaint + transparent relabel):
+  fixed x2, to represent, Contingency 3D, selection wall(s), critical points move, distinguished real positive thimble, the
+  discriminant, discriminant points, decision cells meet the credal region; panel 4 marked schematic (2x3 has six critical points).
+- fig:gsmapstatus (Fig. 2): exact status map, kahler/make_gsmap_status.py (prop numbers read from the .aux). Fork structure: credal
+  branch carries decisions; geometric branch sees margins only. Replaces the second Gemini image (arrows mostly mislabelled).
+- Sources kept: kahler/gsmap_overview_src.jpg, gsmap_layers_src.jpg. 527 pp.
+
+## 145. Arboreal item closed: sec:arboreal, prop:notree (2026-11-26) -- checks AR1, AR2 PASS (exact; not registered, a proof)
+- Theorem audit: all three queued questions forced or cited, none open-predictive -> no registration.
+  K_0 Serre = total monodromy: already Study 85 BT4 (full twist -> F (x) omega^{-+1}); cited, not rerun.
+  Existence: (C*)^2 = T*T^2 polarized -> arboreal skeleton + Maslov data (AGLW 2503.09783, AGEN 2011.08962; Starkston 1707.03446 in dim 4).
+  Stopped pair not audited, nothing claimed. Queue label "Shende--Takeda w1" corrected in the paper (obstruction theory is AGLW).
+- prop:notree (Prop. 264): no Lefschetz fibration with directed FS category = D^b(dP6) has a tree-plumbing distinguished basis
+  (Serre on K_0 unipotent vs -Coxeter of a tree; A'Campo). So Shende 1809.10359 cannot give an arboreal skeleton for W.
+  engine/arboreal_audit.py: AR1 (charpoly (t-1)^6, (S-I)^3=0, (S-I)^2!=0), AR2 (6 trees x orientations x signs = 6144 cases, 0 unipotent).
+- Open: explicit arboreal skeleton for W (e.g. arborealize FLTZ), not attempted. Prop numbers after 264 shifted by 1
+  (localbraid 284, withhold 291, galois23 292); fig:gsmapstatus regenerated from the .aux. 528 pp. No ledger row (proposition, not a registered check).
+- Study 92: held-out lines 9241 and 9242 INVALID (Gate G1: order sums 16 and 26 vs winding 30; 9242 has three order-1 points).
+  Part E therefore INCONCLUSIVE by the frozen rule whatever 9243 gives. Run relaunched for 9243 and Part F.
+
+## 146. Study 92 verdicts + coalescence audit (P1-P6) + 3x4 picture (2026-11-26) -- checks GAF1, QC1-QC5 PASS
+- Amendment 92-A frozen after exact 9211 validation; fresh lines: 9244 INVALID (orders 25, puncture windings -7..-9, order-1 event,
+  G2 missing 22,23), 9245 INVALID (order-1 event), 9246 VALID and agrees with all (3888, 144, line [0,0,0,1,1], mod5 index 1,
+  triangle {0,1,2}). One valid line -> GA-EA1..EA4 INCONCLUSIVE (partE_A/out/verdicts_EA.log). Final; further point-finder changes
+  = new study. Secondary 9241-9243 reruns still running (run_all_A.sh, resumable; outside every verdict).
+- Part F: GA-F1 PASS (82 collisions, 0 off ties, seed 9202, 12 walks). Ledger id GAF1 (LG2 regex needs \w).
+- Theorem audit (sec:coalaudit): prop:pairsgeneric 293 (P1), P2 = prop:poison88 (cited), prop:tiestokes 294 (P4, CDG Thm 1.3;
+  correction vs chat: n_i DO jump at Stokes walls of intersecting pairs; ties trivial; [Gamma] changes only at caustics),
+  prop:uniformcoal 295 (P5: uniform margins only; values 6,-2x3,-3x2; (1,3,2) block collection in braid orbit, word 2,1,0,3,2,1,1,2,3),
+  prop:fourreal 296 (P3 part: >=4 real crit pts, one per orthant, degrees +1,-1,-1,-1). P3 remainder (chamber topology) OPEN,
+  P6 (Study 92 mod-3 signature <-> coalescence) OPEN: triangles = table rows (QC4); registration needs F_3^5 <-> K_0 link first. Nothing registered.
+- engine/coalesce_audit.py (QC1-QC5; prefix CO was taken by Study 39 -> QC), p3_holes.py (exploratory), p3_loop.py (failed: solver
+  untrusted at large L; superseded by the validated p3_holes run). Ledger row ties-coalescence-dp6.
+- 3x4 picture (fig:viz96, engine/viz34/): 96 solutions at L=10,20,30; tropical subdivision at calibration margins: 52 simplices,
+  vols 1x26, 2x10, 3x15, 5x1 (=96), dual graph 134 edges, 83 cycles (no tree); uniform margins: one cluster of 96.
+  Failed conjecture recorded: crit pts are NOT near vertices of T(f,g) (80 vertices; distance median 0.12 at L=10 and 20).
+- gsmap_status regenerated ("on two lines", "replication inconclusive"). 533 pp.
+
+## 147. Status map redrawn in the eight-column layout (2026-11-26) -- figure only, no new checks
+- kahler/make_gsmap_status.py v2: fig:gsmapstatus (picture 2) redrawn in the column layout of the author's second Gemini picture,
+  statuses exact, proposition numbers from the .aux (adds 264, 275, 293-296). Neighbour arrows only where a result links columns
+  (x marks 6-7 and 7-8); long links in lanes (credal->decisions; margins->toric; tables->contexts; open gluing<->thimbles;
+  conjectural thimbles->decisions). Caption lists seven corrections to the Gemini picture. The Gemini image itself is not included.
+- v1 script and PNG kept in the session scratchpad only. 533 pp, 0 undefined, ledger 3/3.
+- Study 92 secondary reruns (bb4bd6viq): 9241 done, 9242-9243 running; report outside every verdict.
+- Proposed next (awaiting go): theorem audit of the P3 remainder = path-dependence experiment of the author's note; then P6 link.
+- Secondary update: 9241, 9242 INVALID; 9243 not completed (stopped at time limit, not restarted).
+
+## 148. Manipulation theorem audit (2026-11-26) -- checks MA1-MA4 PASS (runs 1, 2 FAILED and kept)
+- engine/manip_audit.py (+ manip_audit_output.txt; failed runs manip_audit_output_run1_FAILED.txt, _run2_FAILED.txt);
+  exploratory scripts in engine/manip/ (derive.py, grid.py, xcheck.py, disc.py; not cited).
+- sec:manipaudit: prop:contrasts (297; MA1), prop:nohistory (298; forced, cited Kouchnirenko/Broughton/Pham/Douai-Sabbah),
+  prop:folds (299; MA2-MA4, computer-assisted). Dated correction to prop:tiestokes: the transported class is flat across
+  caustics too; "a change of the transported cycle requires a caustic" was wrong.
+- The note's experiment (same endpoint, different history) is negative on real data by construction.
+- gsmap_status column 4/5 text and caption item (v) updated. Ledger row manipulation-audit-dp6; previous row's open item closed.
+- OPEN (candidate Study 93, needs go): manipulation cost = margin distance to D16 = 0 vs distance to a decision change.
+
+## 149. Grading explanations from a visible decision (2026-11-26) -- checks XG1-XG8 PASS (dev runs 1, 2 FAILED and kept)
+- engine/explain_audit.py (+ output; explain_audit_output_dev1_FAILED.txt, _dev2_FAILED.txt). Finite exact models; synthetic.
+- sec:explaudit: grade table; prop:explgalois (300), prop:truthglue (301: true claims fit and glue; informed fabrication passes;
+  detection needs verification, hypergeometric; reversal forces an evidence or rule change), prop:explrefine (302),
+  prop:explident (303). Worked stylised cases: outbreak attributed to monkeys (user corrected 'bat' -> 'monkey');
+  CEO ousted and reinstated. Finding: a refutation can hit an idle claim (knowledge) and leave the load-bearing core intact.
+- OPEN (not registered): content/robustness on contingency tables with threshold decisions; verification needed to bound an
+  informed fabricator across sources. Study 93 (fold distance) deferred until the thimbles-as-hypotheses test passes.
+
+## 150. Multi-source worked cases for explanation grading (2026-11-26) -- checks XC1-XC4 PASS
+- engine/explain_cases.py (+ explain_cases_output.txt). Records are functions of the hidden state; identifiability by records.
+- sec:explaudit rewritten after review: grade table uses possible/robust/contradicted/underdetermined; cases are now
+  1 procurement (main; A's sheet underdetermines H1-H3; re-test + criteria log + sheet/communications separate all four;
+  other bidders' sheets separate nothing in one tender), 2 access revocation (authorised-instruction account fits only with an
+  instruction produced after the decision = retrospective; H1 vs H3 underdetermined even by all four logs in some states),
+  3 CEO (reversal alone does not refute misconduct; verified compliance does). Outbreak case replaced (dated note; XG5's
+  absence-of-denominator lesson kept abstractly). New prop:explsep (304): justification, cause, narrative independent (XC3).
+- OPEN (not registered): cross-tender detection of preference; content/robustness on tables; verification budget vs fabricator.
+
+## 151. Verification vs informed fabrication + credal version (2026-11-26) -- checks VF1-VF5, KC1-KC3 PASS
+- engine/verify_audit.py (+ output; dev run 1 kept). Props 305 verifyuniform, 306 verifycost (m=1 equal rates; m>=2 counterexample
+  against a review suggestion), 307 verifycut (zero-detection boundary = indistinguishability), structured audit game (LP):
+  procurement needs the re-test in every world (detection 0 below cost 5, then 1); access 0,1/3,1/2,2/3,1 at budgets 1-5;
+  308 credalexpl (identification is an up-set; fabricated cell with true margins passes; content/robustness on tables).
+- Collusion: engine/study93_collusion/PREREG93_DRAFT.md -- DRAFT, NOT FROZEN, NOT RUN; needs author's go to freeze.
+
+## 152. Exact overview figure for the explanation section (2026-11-26) -- figure only
+- kahler/make_explgrade_fig.py -> explgrade.png, fig:explgrade at the start of sec:explaudit. Seven panels in the layout of the
+  author's second Gemini picture; numbers read from verify_audit_output.txt (VF4, VF5, KC3), up-set recomputed, prop numbers from .aux.
+  Caption lists the Gemini picture's errors (procurement step at 4 not 5, garbled bound, misplaced arrow, robust drawn as crossed,
+  'proved' missing from legend, D_G for D_s, extra half-steps). The Gemini image itself is not included.
+
+## 153. Study 93 (collusion) frozen and run (2026-11-26) -- S93P2 PASS; S93P1, S93P3 FAIL (kept)
+- PREREG93.md frozen (SHA-256) before any code; study93.py hashed before the registered run; smoke seed 9399 (3 inst, crash only);
+  registered seed 9301, 500 instances, 0 gate failures. verdicts93.log: P1 FAIL 4/130 (3.1% vs 60%); P2 PASS 432/614 (70.4% vs 70%);
+  P3 FAIL Z(1) = Z(2) = 0.
+- posthoc93.txt (labelled; no verdict depends on it): P3 was forced to fail (max cost 3 <= B = 4) -- theorem-audit gap, recorded.
+  P1: one recorder on a single-recorder facet rarely helps (5/115); from 2 to 3 recorders it helped 14/15. Gluing alone blocks
+  fabrication in 97/88/74% of instances for s = 1/2/3.
+- Paper: Study 93 paragraph in sec:explaudit; fig:explgrade panel 5 updated. Ledger row study93-collusion cites S93P2 only.
+- Lesson for future audits: check whether a registered quantity is pinned by the design parameters (budget vs costs) before freezing.
+
+## 154. Study 94 (redundancy above coalition size) frozen and run (2026-11-26) -- S94Q2, S94Q3 PASS; S94Q1 FAIL (kept)
+- PREREG94.md frozen before code (pinning check done: budgets 1-3 vs costs 1-3); study94.py hashed; smoke 9499; registered 9401,
+  1000 instances, 0 gate failures, 7 forced wins excluded, population 278. Q1 FAIL 22.7% (ties 164/278 dominate); Q2 PASS 59.4%;
+  Q3 PASS Z 0.185 -> 0.354.
+- CORRECTION to Study 93 post hoc (found here): 97/88/74% were certain-detection fractions at B=4; no feasible lie: 73/52/20%.
+  Dated notes in posthoc93.txt and the paper; CHECK_RUN line added.
+- fig:explgrade panel 5: "collusion: Studies 93-94, 3 of 6 passed".
+
+## 155. Algebra/category overview table + functor audit (2026-11-26) -- checks FN1, FN2 PASS
+- tab:algcat after fig:gsmapstatus (page 5): ten structures with objects, morphisms/composition, status, references.
+- Dated update note under the sec:threecat table (its third row was superseded by thm:dp6cat, cor:dp6c).
+- sec:functoraudit (placed before sec:strand33 to keep numbering): prop:codiscrete (309: mirror data constant on Hom-sets,
+  factor through the codiscrete category), prop:fibreobjects (310: couplings appear as objects with no morphisms).
+  Open: (O1) pseudo-functor of continuation equivalences over margins; (O2) couplings as correspondences between mirrors.
+- Placement first renumbered all later props; caught and moved before release (CHECK_RUN note).
+
+## 156. Tropical selection, monotonicity and composition (2026-11-26) -- checks TX1-TX4 PASS (dev run 1 FAILED, kept)
+- engine/selection_functor_audit.py. Paragraph after sec:functoraudit: prop:decoherence (311: Markov gluing = phase average of
+  composition of amplitude matrices; margin projection of a coupling torus = product fibre), monotonicity discussion (only the
+  uniform fibre is monotone; WW applies only there; Fukaya 2025 for unobstructed; FOOO iterated max-min = leximin = thm:selection),
+  prop:selcompose (312: independence is a semifunctor; no unital selection across sizes; leximin does not compose, exact example).
+- Bib: WehrheimWoodward2010 (author-supplied PDF), Fukaya2025 (SIGMA 21 (2025) 031; verified online). tab:algcat gained a row.
+- Open (O2, precise form): is independence the only continuous relabelling-natural selection preserving composition?
+
+## 157. Review feedback on selection functors + figure fixes (2026-11-26) -- checks TX5, TX6 PASS
+- prop:selcompose (ii) strengthened to the no-global-section theorem (stochastic kernel with stochastic inverse = permutation;
+  selector preserving composition and identities exists only on permutation-equivalent laws), with proof; (iii) now gives the
+  minimal counterexample (denominator 3, p = q = r = (1/3,2/3): leximin not even idempotent) plus the earlier one with differences.
+- FOOO wording softened (constructs a non-displaceable fibre under its hypotheses; equals leximin under thm:selection's hypotheses;
+  no uniqueness claim); Fukaya 2025 caveat (no coupling construction supplied); table of three kinds of composition added.
+- Figures: fig:explgrade redrawn in a light theme (author's preference for white pages; dark script kept in scratchpad);
+  fig:gswithhold patch now reads prop numbers from .aux (Prop. 290 -> 291); fig:chainglue 'Prop. 78' was wrong (prop:poison) ->
+  prop:lift 96 from .aux. All figure scripts now read proposition numbers from the .aux.
+
+## OPEN CATEGORICAL TODO LIST (kept at the author's request, 2026-11-26; update status here, never delete items)
+1. No functor from Cpl to the thimble category. The probability composition (matrix gluing) and the directed A-infinity
+   composition are unconnected; this is the paper's central categorical gap.
+   Status 2026-11-26: partly audited. Forced negatives: prop:codiscrete (309), prop:fibreobjects (310), prop:decoherence (311),
+   prop:selcompose (312: no global section; independence a semifunctor; leximin neither composes nor is idempotent).
+   Open: (O1) pseudo-functor of continuation equivalences over margins; (O2) semifunctor question -- is independence the only
+   continuous relabelling-natural selection preserving composition? Tools: Wehrheim-Woodward 2010, Fukaya 2025 (SIGMA 21, 031).
+2. No construction relates gluing obstructions (contexts) to thimbles. This is the open red arrow in the status map.
+   Status: open; nothing attempted yet.
+3. Naturality of wall-crossing. The continuation-functor checks of Study 81 failed.
+   Status: open (Study 81 MW6 failures kept); overlaps with item 1 (O1).
+4. The category at a collision is not computed.
+   Status: open.
+   Update 2026-11-27 (entry 162): the substrate is now explicit -- for the Theta = 0 normalization the FLTZ sheaf category is an
+   exit-path category with 6 objects, isomorphic to a full strong exceptional collection (thm:exitdp6). Collisions, ties, Stokes
+   crossings and caustics act on the Lefschetz data over this fixed substrate (tab:events). The category itself does not change at
+   a collision; what remains open is the identification of thimble bases across a caustic (a convention) and item 3.
+   UPDATE 2026-11-27 (entry 167, sec:openrevisit, tab:openitems):
+   Item 1: target re-chosen as the groupoid of distinguished bases. thm:basisdescent (338): forced descent criterion; functor from
+     couplings (margins in one Lefschetz region) to bases; K_0 monodromy trivial (proved), basis monodromy trivial on sampled loops
+     (numerical BD1-BD4); internal A-infinity composition unreachable through mirror data (forced). Open: certified continuation;
+     identification across folds.
+   Item 2: CLOSED NEGATIVELY. prop:contextnogo (339): obstruction switches on at q = 2/3 while every mirror invariant is constant;
+     obstruction is polyhedral (signed solutions always exist), not an H^1 class.
+   Item 3: STATUS WAS STALE -- Study 82 (prop:path82) already resolved the Study 81 failures on one wall / one path (natural on the
+     unchanged objects; mutation on the new one). Open: beyond one wall, certified continuation, folds.
+   Item 4: category unchanged (proved, thm:exitdp6); local A_2 caustic model and identification across it open (part of item 3).
+
+## 158. Cotangent realization and the history locus (2026-11-26) -- checks HR1, HR2, HR4 PASS (HR3 float, reported only)
+- engine/cotangent_audit.py. Props 313 cotangent (strict functor Cpl -> canonical relations on full-support laws),
+  314 histlocus (V_pqr(s) contains p, convex, dim = (n-1) - rank; clean intersection of dimension (n-1-rho)+(m-1-rho);
+  leximin 2->2->2: V = {p} in 178/202), 315 intdescent (integral stochastic = deterministic; narrow statement).
+  Floer comparison / lax functor stated as conditional with the missing pieces listed. Bib: Weinstein2010 (verified online).
+- TODO LIST item 1 status update: probability composition -> cotangent geometry works strictly (313); history vs reselection
+  invariant V (314); cotangent -> directed thimble category still open (natural descent deterministic only, 315).
+
+## 159. Selections, effects, merges and exterior effect propagation (2026-11-27)
+- Checks NU1-NU4, NU6, MG1-MG3, OE1-OE4 PASS (dev runs kept: naturality dev1-3, merge dev1). Props 316 natunique, 317 effectdecomp,
+  318 binaryclass (hand proof via the effect scalar lambda), 319 mergedescent, 320 exteffect. tab:algcat gained an "effects" row.
+- Algebraic deliverable: K = J + E; binary leximin composes iff an endpoint is uniform; uniform endpoint sufficient in all dims;
+  necessity beyond binary computed only. Geometric deliverable: merges descend to tori (tau = y1 y2, a' = prod a) but W' o tau
+  multiplies merged terms: no intertwining; critical points not preserved. Meeting point stated in the paper.
+- Author's "most important idea": oriented exterior effect propagation (sec. paragraph after mergedescent). Open: weights,
+  subdivision invariance, cycle holonomy vs gluing obstruction (= todo item 2).
+- TODO LIST status update: item 1 -- the deterministic-subcategory bridge fails at the potential (319); remaining routes:
+  non-integral correspondences, other coefficient maps. Item 2 -- now has a concrete candidate: effect holonomy around cycles.
+
+## 160. Arboreal wedge products section (2026-11-27) -- checks AW1, AW2, AW4-AW6 PASS (AW3, AW7 computed; dev run 1 kept)
+- New \subsection sec:arborealwedge (23.12) replaces the earlier paragraph (prop:exteffect keeps number 320); props 321 wedgegen,
+  322 wedgehide. Contents: conventions (row; embedding order and weights; no equal weights), formula (13.1) and orientation,
+  defect aggregates + leximin step-8 example, generation under unit weights, weighted identity, hidden third order (exact
+  family; generic with >= 4 routes and non-uniform weights), status, dated corrections to the author's note, connections,
+  and sec:orders (programme: orders 0-3; event-thimble branching construction; third-order design). Honours prop:notree (264)
+  in three places: the structure is organised by variables and fold events in time, never by the vanishing-cycle pattern.
+- Next (author): study third-order effects; any study needs a theorem audit (pinning check) and freezing before running.
+
+## 161. Structure versus randomness (2026-11-27) -- checks PV1-PV5 PASS (dev run 1 FAILED, kept)
+Author notes (designed vs random decomposition; "randomness has no structure"). New \subsection sec:structnoise (23.13), before sec:strand33.
+- prop:provbase (323): a = b + d + eps needs the baseline b; the k-wedge has 3^k terms (27 at order 3, not 8).
+- prop:noisewedge (324): E[eps_i ^ eps_j] = Alt(C_ij) (zero for common shocks); third-order expansion with two-noise terms;
+  parity (global sign symmetry kills odd-noise terms only; per-branch symmetry kills all); Gaussian odd moments vanish; magnitudes > 0.
+- def:orientfree; prop:obfusc (326): an orientation is hidden only by giving it up (2q-1 visible); Chebyshev detection 4 sigma^2/(n mu^2);
+  power <= size + TV: a law-mimicking design is undetectable at every n.
+- prop:factwedge (327): factorial Delta_123 (linear, in T) and d1^d2^d3 (in Lambda^3 T) are independent.
+- Corrections to the notes listed in the paper (baseline; common shocks; two-noise contamination; principle holds for signed moments only;
+  structure scans over C(m,3) triples need registered multiplicity control).
+- Fig. 119 (fig:gsthird): author's Gemini image, reproduced as supplied (dark), errors listed in caption.
+- Dev run 1 FAILED: PV4 additive design not a valid law (p(1,1,1) negative); effects halved; kept as *_dev1_FAILED.txt.
+Script engine/structure_noise_audit.py; output engine/structure_noise_audit_output.txt. Not registered (proofs).
+
+## 162. FLTZ substrate for dP6 as an exit-path category (2026-11-27) -- checks XP1-XP6 PASS
+New \subsection sec:fltzexit (23.14). Three arrows audited separately: GPS (cited; par:gpsaudit), Kuwagaki (cited; now proved directly
+for dP6), FS(W) = W((C*)^2, W^-1(-inf)) with Zhou's skeleton and GKS isotopy (cited).
+- prop:fltzconormal (328): centrally symmetric fan => Lambda_Sigma (Theta = 0) = union of conormals => constructible along 3 circles.
+- thm:exitdp6 (329): Exit (Hom 2/1/3, each corner hit twice) ~ opposite of O(-H), O(-2H+sum E) | O(-H+E_i) | O; 12 isomorphisms
+  (brute force over 3456); Sh^c ~ Fun(Exit, Perf) ~ D^b Coh(dP6); K0 rank 6; Serre (t-1)^6.
+- CORRECTION to my 2026-11-27 chat claim: the triple-point picture is NOT our stop. Zhou normalization of the fibre at -infinity
+  (positive coefficients) is Theta = pi: three double points with half-cone conditions, 12 strata (XP6). Triple point = Theta = 0
+  (fibre at +infinity; FLTZ/Kuwagaki). Equivalence by isotopy of stops: cited, not computed; not canonical (monodromy at infinity).
+- Also: arrow (a) of the proposal was largely already in the paper (part (c) audit, Studies 78/84; Study 70 = coefficient monodromy).
+- tab:events (21); terminology "critical-value data" (not central charges); causal chain D -> U -> critical points -> event.
+- Fig. 120 (fig:gssubstrate): Gemini image from our prompt, errors (i)-(vii) listed in caption.
+- Open: direct Theta = pi computation; identification with Kuwagaki's functor; arborealisation of local germs.
+Script engine/fltz_exitpath_audit.py; output engine/fltz_exitpath_audit_output.txt.
+
+## 163. Figs 119 and 120 redrawn exactly (2026-11-27) -- figures only, no new checks
+At the author's request the two AI-generated pictures were replaced by exact redraws on a light background
+(kahler/make_struct_substrate_figs.py; reads proposition numbers from the .aux). Captions now describe only the redrawn content
+(the errata lists were removed). Fig 120 Tier 1 is drawn from the actual geometry: circles x=0, y=0, x+y=0, p at the identified
+corners, two faces, true angles at p (0, 90, 135, 180, 270, 315 deg) with sectors alternating f1/f2; Theta = pi inset with the three
+double points (1/2,1/2), (1/2,0), (0,1/2); quiver with Hom 2/1/3; collection with arrows along nonzero Hom.
+The supplied images gs_thirdorder_src.jpg and gs_substrate_src.jpg are kept on disk, unused.
+
+## 164. Reverse arboreal wedge: centre to edge with hierarchical coherence (2026-11-27) -- checks RW1-RW6, XP7 PASS (two dev runs FAILED, kept)
+Author's roads/cities/country picture + review of a contraction rule and backward Markov transport. New \subsection sec:reversewedge,
+placed DIRECTLY AFTER 23.12 at the author's request (so edge->centre and centre->edge sit together). This RENUMBERS later material:
+sec:structnoise 23.13->23.14, sec:fltzexit 23.14->23.15; Props 323-329 -> 327-333; Figs 119,120 -> 120,121; Table 21 -> 22.
+Figure scripts read the .aux, so the figures were regenerated after compiling.
+- prop:silence (323): rank < k gives zero aggregate; zero aggregate silence is not collinearity (b1, b2, 2b1+b2).
+- prop:bayesadj (324): K* = D_c^-1 K^T D_v is the Fisher adjoint, = sharp L^T flat of prop:cotangent; LL* has spectrum in [0,1], so
+  Bayes back-transport is not coherent; the minimal-norm right inverse L*(LL*)^+ is.
+- prop:contractround (325): iota_{c_i}A is orthogonal to c_i; for decomposable A (always when <= 4 states) the round trip is kappa A,
+  kappa = <alpha_w(c), A>; review's example kappa = 81; rescaled rule coherent iff kappa > 0; kappa < 0 occurs (7/395);
+  from five states the direction can fail (RW4).
+  CORRECTION to my chat reply of 2026-11-27: I said the direction can fail at a four-state centre. Wrong: every bivector in dim 3 is
+  decomposable, so direction fails only from five states.
+- thm:hiercoh (326): linear below the root (reachable sets F_v, minimal-norm splits), existence criterion, composition, no superposition
+  at the top (cross term), decidable for finite hierarchies (Tarski-Seidenberg). Table 21 (tab:layers); Fig 119 (fig:reversewedge).
+- Tiling remarks: Berger (scope), Goodman-Strauss, Mosse (recognizability = when aggregation inverts), Anderson-Putnam; substrate lifts
+  to the triangular (Theta=0) and kagome (Theta=pi) tilings (XP7, added to fltz_exitpath_audit.py).
+- Dev runs FAILED and kept: RW1 test bug (non-collinear "collinear" configurations); XP7 counted diagonal crossings as sides.
+Open: characterize the sign of kappa; other allocation rules; covering requirements over sets of services.
+Scripts: engine/reverse_wedge_audit.py, kahler/make_reverse_wedge_fig.py.
+
+## 165. Arboreal meet coherence; arboreal contraction naming; recognizability fix (2026-11-27) -- checks MT1-MT5 PASS (3 dev runs kept)
+- §23.13 renamed "The arboreal contraction: coherent allocation from the centre to the edges" (label sec:reversewedge unchanged).
+  Naming: wedge (up), contraction (down), meet/antiwedge (across). "anti-wedge" avoided for the downward map (it means the meet).
+- Recognizability bullet rewritten (author's correction): tiling recognizability (unique supertile decomposition) vs branch
+  identifiability (injectivity of the aggregation map); the wedge fails the latter; recognizability is a comparison only.
+- New \subsection sec:arborealmeet (23.14), after 23.13. RENUMBERS: structnoise 23.14->23.15, fltzexit 23.15->23.16;
+  Props 327-333 -> 330-336. New: prop:meetcap (327), thm:meetglobal (328), prop:meetaffine (329). Figures/tables unchanged.
+  * meet = star^-1(star A ^ star B) represents S1 cap S2 iff S1 + S2 = V; zero otherwise (even S1 = S2); rank test is exact.
+  * pullbacks rho^-1 into tile spaces; matching operator delta = cellular-sheaf coboundary; assemblies = ker delta.
+  * one-step meets necessary not sufficient even on trees (chain example); tree recursion exact; cycles: ker delta ~ ker(H - I);
+    Euler count dim H0 - dim H1 = sum dim X - sum dim V; affine via homogenization; inequalities -> LP.
+  * lateral ring with holonomy diag(2,1) makes every order-2 requirement infeasible (MT5); thm:hiercoh(ii) holds with the image of
+    ker delta cap F in place of the product of reachable sets.
+- Dev runs (test-code bugs, kept): crash (rank helper), MT1 FAIL (forced S2 size), crashes in MT3 (sample) and MT4 (matrix+int).
+Script engine/meet_coherence_audit.py. Cites Barnabei-Brini-Rota 1985, Hansen-Ghrist 2019.
+
+## 166. Offset obstruction, coupled benchmark, operations figure (2026-11-27) -- checks MT6-MT8 PASS
+Author's benchmark + review. Added to sec:arborealmeet (23.14), after prop:meetaffine:
+- prop:offsetobs (330): delta x = b solvable iff b perp ker delta^* (H^1 class zero); obstruction = harmonic projection; plain
+  differences: cycle-sum criterion (metric-independent), obstruction = cycle-space component (review's triangle: sum 3);
+  on a cycle dim H^0 = dim H^1 = dim ker(H - I): holonomy kills assemblies but makes offsets solvable, and vice versa.
+  Notation fixed: ker delta always contains 0; the empty set is the affine fibre.
+- tab:meetcases (22): COUPLED four cases at a three-state centre (tile states = branch effects; wedge on assemblies):
+  collinear interfaces (A = 0, R = 0 only); clash (meet = 3, a nonzero SCALAR representing {0}; only assembly 0); offsets with
+  cycle sum (1,1) (no assembly); offsets with cycle sum 0 from p = ((2,1),(1,3),(-1,2)) (A(x) = 15 + x ^ 2(p3 - p1), every R).
+  Corrections to the supplied benchmark: S1 = S2 (sum-zero plane) tested nothing; its first "cycle" narrative was choice-dependent,
+  not an obstruction; the wedge column was decoupled from the matching system; "4-tile" was a 3-tile cycle.
+- fig:meetops (120): four operations (wedge, contraction, meet, matching) + the four cases; script kahler/make_meet_fig.py.
+- RENUMBERS: Props 330-336 -> 331-337; Figs 120,121 -> 121,122; Tables 22 -> 23 (events). A LaTeX run aborted once
+  (itemize inside \caption); fixed by inline (i)-(iv); no output had been overwritten.
+
+## 167. Open categorical items revisited (2026-11-27) -- checks BD1-BD4 (numerical), CN1-CN3 (exact) PASS; 4 BD dev runs kept
+New \subsection sec:openrevisit (23.17), placed before sec:strand33 (no renumbering of earlier items).
+- thm:basisdescent (338), prop:contextnogo (339), tab:openitems (24). Pointers added (no numbering change) in the status table row
+  "Cpl -> thimbles" and in (O1).
+- BD dev runs kept: (1) crash: float resultant in sympy; (2) FAIL: Newton continuation collapsed two critical points onto one root;
+  fixed by recomputing all roots from an exact resultant at each step + optimal assignment + step refinement; (3) FAIL: loops crossed
+  the fold surface (prop:folds) inside the order-tie cell -- found that the cell splits into 4-real and 6-real Lefschetz regions;
+  selection rule (same real count, Lefschetz along the loop) fixed BEFORE run 4; (4) crash in BD4 (undefined name after refactor).
+  Run 5 added the grid scan to BD1 so its claim is checked in the script. Rejected fold-crossing loops: 2 of 8 nontrivial words
+  (observation only; tracked through near-degeneracy).
+- Also delivered: image prompt for "antiwedge and tiling" (chat only, not in the paper).
+
+## 168. Definition of "arboreal structure" (2026-11-27) -- text only, no checks, no renumbering
+Unnumbered definition added in sec:arborealwedge after "On the name": (a) effect graph G (finite, no directed cycles, kernels on
+edges; merges and undirected cycles allowed); (b) branch tree G_c = G unfolded at a centre c (rooted tree of directed paths ending at
+c), whose branches the WEDGE combines; (c) hierarchy H (rooted tree; CONTRACTION allocates down it) plus lateral interfaces I (may
+form cycles; MEET and matching act on them). "Arboreal" = a rooted tree (G_c or H); cycles only in G before unfolding and in I.
+Distinct from Nadler's arboreal skeleta (prop:notree). Pointers added in sec:reversewedge ("Setting") and sec:arborealmeet ("Interfaces").
+Resolves the inconsistency: 23.12 said "graphs with cycles", 23.13 "finite rooted tree", 23.14 tree + lateral edges.
+
+## 169. Study 95: end-to-end tiling test on the contiguous US (2026-11-27) -- REGISTERED, all 7 predictions PASS; TJ1-TJ4 PASS
+Folder engine/study95_tiling/. Real geography (us-atlas 3.0.1, Census boundaries; npm us-atlas), synthetic weather (seeded).
+Truth (held out, truth95.json): 107 borders, 57 tripoints, Four Corners quadripoint, point contacts AZ-CO / NM-UT, bridge ME-NH;
+one degenerate arc at OR-CA-NV treated as junction. Observers read data + public95.json (states, Census divisions) only.
+Theorem audit (audit95.py, before registration): TJ1 exact junction-channel law; TJ2 border channel odd moments 0, factorization;
+TJ3 triangles of border graph = 57 tripoints (no separating triangles), quadripoint = 4-cycle; TJ4 ME-NH only bridge.
+Pilot (seeds 9001-9008) fixed three design defects BEFORE freezing: inflated LS noise scale; LS masking -> L1 fit; L1 zero-collapse
+of the scale -> nonzero-residual scale. PREREG95.md + code + truth frozen (FROZEN.txt) before the single run.
+Results (seed 950095): P1 borders 104/107, FDP 0.046 (calibration); P2 no point contact (calibration); P3 topological junctions
+51/57, FDP 0; P4 CM order-3 junctions 46/57, FDP 0; P5 topological >= order-3 data; P6 tamper 3/4, 0 false flags (miss = KY-WV,
+which the DM missed as a border -- post hoc: tiling errors become matching blind spots); P7 A2, A3 p = 0.005, round trip 7e-14.
+Missed borders KY-MO, KY-WV, TN-VA (high-degree states); 5 false long-range borders, no false triangle.
+Paper: sec:study95 (23.18), prop:study95see (340), tab:study95 (25), fig:study95 (123; kahler/make_study95_fig.py).
+Ledger checks S95P1-S95P7 (= registered P1-P7, renamed to avoid collisions with Study 93's P1-P3).
