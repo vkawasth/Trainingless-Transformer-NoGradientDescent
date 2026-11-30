@@ -1,0 +1,47 @@
+=== HS3 registered run 2026-11-28 11:54:11: R_c = R_lo = 24.0, T = 960.0, certified threshold T' = 720.0, 42 states
+  (C) state  0 base_t-0.1                  : evaluated  10030260  O   555552  W   296544  G  2214029  S  3276109  depth 13  unresolved 0  26.8s
+  (C) state  1 s81/82_t-0.01               : evaluated   9882076  O   555024  W   307840  G  2219055  S  3186223  depth  8  unresolved 0  27.4s
+  (C) state  2 s81/82_t-0.04               : evaluated   9902608  O   555096  W   301556  G  2218766  S  3202990  depth  9  unresolved 0  27.0s
+  (C) state  3 s81/82_t-0.07               : evaluated   9966208  O   555348  W   300351  G  2207040  S  3247469  depth 11  unresolved 0  29.3s
+  (C) state  4 s81/82_t-0.1                : evaluated  10030260  O   555552  W   296544  G  2214029  S  3276109  depth 13  unresolved 0  28.6s
+  (C) state  5 s81/82_t0.005               : evaluated   9872546  O   554820  W   313514  G  2223176  S  3171867  depth  8  unresolved 0  28.2s
+  (C) state  6 s81/82_t0.01                : evaluated   9881786  O   554724  W   313647  G  2227507  S  3172119  depth  7  unresolved 0  27.5s
+  (C) state  7 s81/82_t0.015               : evaluated   9873434  O   554748  W   314194  G  2224286  S  3170593  depth  8  unresolved 0  27.3s
+  (C) state  8 s81/82_t0.01525             : evaluated   9872896  O   554724  W   314135  G  2224457  S  3170236  depth  8  unresolved 0  27.5s
+  (C) state  9 s81/82_t0.0155              : evaluated   9872786  O   554724  W   314144  G  2224849  S  3169780  depth  8  unresolved 0  28.6s
+  (C) state 10 s81/82_t0.01575             : evaluated   9873284  O   554724  W   314171  G  2225510  S  3169341  depth  8  unresolved 0  27.6s
+  (C) state 11 s81/82_t0.016               : evaluated   9874760  O   554724  W   314040  G  2226546  S  3169174  depth  8  unresolved 0  27.5s
+  (C) state 12 s81/82_t0.01625             : evaluated   9875556  O   554724  W   314017  G  2226857  S  3169284  depth  8  unresolved 0  28.6s
+  (C) state 13 s81/82_t0.0165              : evaluated   9876508  O   554748  W   314041  G  2227331  S  3169238  depth  8  unresolved 0  27.6s
+  (C) state 14 s81/82_t0.01675             : evaluated   9877468  O   554724  W   314075  G  2227825  S  3169214  depth  8  unresolved 0  27.1s
+  (C) state 15 s81/82_t0.017               : evaluated   9877324  O   554700  W   314138  G  2227366  S  3169562  depth  8  unresolved 0  28.2s
+  (C) state 16 s81/82_t0.01725             : evaluated   9877944  O   554700  W   314100  G  2227489  S  3169787  depth  8  unresolved 0  28.7s
+  (C) state 17 s81/82_t0.0175              : evaluated   9872748  O   554700  W   314128  G  2227176  S  3167474  depth  8  unresolved 0  28.2s
+  (C) state 18 s81/82_t0.02                : evaluated   9878874  O   554700  W   314127  G  2229665  S  3168049  depth  7  unresolved 0  28.5s
+  (C) state 19 s81/82_t0.025               : evaluated   9876030  O   554628  W   314207  G  2233474  S  3162810  depth  8  unresolved 0  28.0s
+  (C) state 20 s83_8301_E0_L20_s1.0000     : evaluated   9924304  O   554916  W   306974  G  2241877  S  3185489  depth  7  unresolved 0  28.6s
+  (C) state 21 s83_8301_E0_L20_s10.9000    : evaluated   9387414  O   554724  W   317351  G  1972746  S  3175990  depth  6  unresolved 0  27.2s
+  (C) state 22 s83_8301_E0_L20_s11.2500    : evaluated   9377094  O   554892  W   318087  G  1968714  S  3173958  depth  6  unresolved 0  26.8s
+  (C) state 23 s83_8301_E0_L20_s2.5000     : evaluated   9924304  O   554916  W   306974  G  2241877  S  3185489  depth  7  unresolved 0  28.0s
+  (C) state 24 s83_8301_E0_L20_s3.1781     : evaluated   9905194  O   554964  W   306389  G  2236697  S  3181651  depth  7  unresolved 0  28.1s
+  (C) state 25 s83_8301_E0_L20_s3.4000     : evaluated   9869112  O   555192  W   311353  G  2228424  S  3166691  depth  7  unresolved 0  28.5s
+  (C) state 26 s83_8302_B0_L20_s3.0359     : evaluated   9916132  O   554928  W   304876  G  2243155  S  3182211  depth  7  unresolved 0  29.3s
+  (C) state 27 s83_8302_B0_L20_s3.2359     : evaluated   9872924  O   555036  W   310795  G  2226024  S  3171711  depth  7  unresolved 0  29.9s
+  (C) state 28 s83_8302_B0_L20_s7.4725     : evaluated   9589864  O   554484  W   316002  G  2023419  S  3228131  depth  6  unresolved 0  28.1s
+  (C) state 29 s83_8302_B0_L20_s7.7725     : evaluated   9589108  O   554436  W   317610  G  2027176  S  3222436  depth  7  unresolved 0  27.9s
+  (C) state 30 s83_8302_C0_L20_s1.0000     : evaluated   9694238  O   554616  W   317845  G  2115220  S  3186542  depth  7  unresolved 0  27.1s
+  (C) state 31 s83_8302_C0_L20_s1.8966     : evaluated   9694238  O   554616  W   317845  G  2115220  S  3186542  depth  7  unresolved 0  26.9s
+  (C) state 32 s83_8302_C0_L20_s4.2774     : evaluated   9593900  O   554460  W   317749  G  2027261  S  3224584  depth  6  unresolved 0  26.6s
+  (C) state 33 s83_8302_C0_L20_s6.0000     : evaluated   9487876  O   554724  W   315826  G  1986533  S  3213959  depth  7  unresolved 0  26.4s
+  (C) state 34 s83_8302_C0_L20_s6.3808     : evaluated   9479440  O   554676  W   315615  G  1983037  S  3213496  depth  6  unresolved 0  26.0s
+  (C) state 35 s83_8302_D0_L20_s3.3632     : evaluated   9895620  O   555036  W   310005  G  2241526  S  3168347  depth  8  unresolved 0  28.5s
+  (C) state 36 s83_8302_D0_L20_s3.5632     : evaluated   9879092  O   555036  W   312972  G  2225278  S  3173364  depth  7  unresolved 0  27.5s
+  (C) state 37 s83_8302_D0_L20_s3.8023     : evaluated   9835702  O   555048  W   311990  G  2214709  S  3163208  depth  7  unresolved 0  27.9s
+  (C) state 38 s83_8302_D0_L20_s4.1023     : evaluated   9779322  O   554880  W   310573  G  2167900  S  3183412  depth  7  unresolved 0  27.7s
+  (C) state 39 s83_8302_E2_L20_s4.7835     : evaluated   9894202  O   554988  W   312284  G  2239789  S  3167144  depth  7  unresolved 0  27.2s
+  (C) state 40 s83_8302_E2_L20_s4.9835     : evaluated   9875582  O   554964  W   313651  G  2228531  S  3167749  depth  7  unresolved 0  27.6s
+  (C) state 41 s83_regress_t0.02           : evaluated   9878874  O   554700  W   314127  G  2229665  S  3168049  depth  7  unresolved 0  26.8s
+PASS HTR1   [(B) |u| >= 24.0, every coefficient vector in [3.73e-4, 0.899]^6: 7200 arcs certified, 0 failed, min lower bound 7.445e-08; sha256 9939d1a7529450e0]
+PASS HTR2   [(C) |u| <= 24.0, |W| >= 720.0: unresolved boxes per state max 0; boxes evaluated total 412288892; max depth 13; resolved by O/W/G/S 23303616/13100406/91661211/133817581]
+PASS HTR3   [(A) GP Def 1.4 for V = {|u| <= 24} cap W^-1(D_960) at all 42 states: critical points in |u| < 24 with |values| <= 148.4 < T' < T; fibres over |t| <= 960 transverse to |u| = r >= 24 (HS2), including the corner |u| = 24, |W| = 960; rho strictly psh (HTA1)]
+PASS HTR4   [validation only: 531 Milnor points with |W| >= 720.0 found by root finding (base state, 3 <= |u| <= 24); min normalized Re(conj W ZW) = 0.9826]

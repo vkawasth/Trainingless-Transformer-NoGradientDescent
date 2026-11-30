@@ -1,0 +1,5 @@
+=== HS3 audit (HTA1-HTA4), 2026-11-28
+PASS HTA1   [(a) d rho ^ dW = (G/2) ds1^ds2: rel err 1.4e-16; (b) ZW = <u,dW>: 3.2e-16; (c) dW = (ZW/r^2) u at 885 Milnor points: 1.5e-12; completion criterion d(log|W|^2 + eps rho) = 0 iff ZW/W in R_<0 consistent: True; (d) Levi form of rho = I/4: True]
+PASS HTA2   [state mode: 3511 Milnor points, S <= 0 at 0, min actual/bound 1.001123; box mode: 3433 points, S <= 0 at 0, min actual/bound 4.013 (both must be >= 1)]
+PASS HTA3   [60000 random boxes (base state and last state), half-widths 1e-4..0.5: enclosure failures {'W': 0, 'G': 0, 'S': 0}; boxes certified per test {'W': np.int64(7101), 'G': 52446, 'S': np.int64(54784)}]
+PASS HTA4   [42 states; HS1 PASS (nondegenerate, convenient); HS2-pre PASS (6 nondegenerate critical points each, BKK-complete); HS2 PASS (R = 24, T = 960); HS4 PASS (distinct angles at s0, so distinct critical values); max |critical value| 148.4 < T' = 720 < T; every state inside the coefficient box]
